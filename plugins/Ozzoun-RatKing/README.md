@@ -1,0 +1,40 @@
+# Rat King (Le Roi des rats)
+
+A new monster for R.E.P.O.: a writhing knot of rats tied by their tails. It lives inside the walls: invisible and untouchable most of the time. You hear it scratch and squeak.
+
+## The waves
+- A wave starts only when a player is within **15 m** of the king, never within **20 m of the truck**, at most every **60 to 90 s** (first one at least 20 s after it appears).
+- **Warning**: **4 s** of squealing inside the walls.
+- The king bursts out of the nearest wall and a **wave of rats** runs about **25 m** at **4.5 m/s**, from the king towards the nearest player and beyond.
+- Inside the wave: **5 damage per second**, at most **25 per wave** and per player, and **40% slower**.
+- The rats ignore objects (nothing gets pushed or broken).
+
+## Counterplay
+- The king stays **out of its wall during the wave and 6 s after it**: the only moment it can be hit. It cannot be grabbed (the rats wriggle free).
+- **120 HP**, tier 2. Killed, no more waves until it comes back like any monster.
+
+## Spawning
+Part of the game's normal monster draw (config `PoolWeight`, 100 = as likely as a vanilla monster, 0 = never). Optional extra copy on top (`BonusChance`, off by default).
+
+## Debug
+`F2` brings it 4 m in front of you, or spawns it (host only), with a first wave 3 s later. Off by default: `EnableSpawnKey = true` in the config.
+
+## Configuration
+`BepInEx/config/maxime.repo.roidesrats.cfg`: every number above (and the number of rats drawn).
+
+## Languages
+The name shown when you grab it follows the game's language, in all 21 languages of R.E.P.O. (English otherwise). Config `[Language] Language` (`Auto` by default) forces one: en, fr, de, es, es-419, it, pt, pt-BR, ru, uk, pl, tr, ja, ko, zh-Hans, zh-Hant, ar, da, fi, sv, th.
+
+| EN | FR | DE | ES | IT | PT | RU | PL | JA | KO | ZH |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Rat King | Roi des rats | Rattenkönig | Rey de las ratas | Re dei ratti | Rei dos Ratos | Крысиный король | Szczurzy król | 鼠の王 | 쥐의 왕 | 鼠王 |
+
+Spawn managers (e.g. Enemy and Valuable Spawn Manager) list it under its fixed name **Roi des rats**, whatever the language.
+
+Translations were made with AI: corrections from native speakers are welcome.
+
+## Made with AI
+
+This mod was created with the help of an AI assistant (**Claude, by Anthropic**): the C# code, the 3D model, textures and animations (all generated in code, no asset bundle, no game files redistributed), the sound effects (synthesized in code; a few of the game's own sounds are also reused at runtime) and this description. The ideas, design choices, balancing and playtesting are mine (Ozzoun) and my friends'. Uploaded with Thunderstore's **AI Generated** category.
+
+Part of the [Monster Collection](https://thunderstore.io/c/repo/p/Ozzoun/MonsterCollection/): 10 new monsters in one install.

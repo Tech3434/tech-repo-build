@@ -1,0 +1,10 @@
+{
+  "name": "TheLocust",
+  "version_number": "1.7.1",
+  "website_url": "",
+  "description": "The Locust from Doctor Nowhere's analog horror now hunts you in R.E.P.O. as a silent stalker enemy. Added: the Sacred Crucifix, the only way to banish it.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}

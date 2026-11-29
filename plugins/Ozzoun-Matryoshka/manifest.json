@@ -1,0 +1,10 @@
+{
+  "name": "Matryoshka",
+  "version_number": "1.0.2",
+  "website_url": "",
+  "description": "Matryoshka (La Matriochka): a giant lacquered metal nesting doll. Hurt it and it splits: 1 large, 2 medium, 4 small that break your loot.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}

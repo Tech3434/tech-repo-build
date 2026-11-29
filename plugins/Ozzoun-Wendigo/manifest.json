@@ -1,0 +1,10 @@
+{
+  "name": "Wendigo",
+  "version_number": "1.0.2",
+  "website_url": "",
+  "description": "Wendigo (Le Wendigo): hears your footsteps through walls, hunts you down, and its gaze freezes you solid. Crouch, hide, break its sight.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "LoadingWidgetREPO",
+  "version_number": "1.4.0",
+  "website_url": "https://github.com/redos7/LoadingWidgetREPO",
+  "description": "Loading-screen panel for every player: live load states with stuck detection, talking bars, local voice volume; kick/ban and stuck-load lobby rescue for moderators. Works standalone; full SharePermissions integration when installed",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}

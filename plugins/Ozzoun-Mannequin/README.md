@@ -1,0 +1,45 @@
+# Mannequin (Le Mannequin)
+
+A new monster for R.E.P.O.: a life-size articulated wooden mannequin (1.9 m), faceless, with brass ball joints. It never moves while someone is looking at it.
+
+## Watching
+- It is **frozen** as long as at least one player looks at it: within **40 degrees** of the centre of their screen, within **20 m**, with a clear line of sight to its head, chest or knee.
+- Nobody looking for **0.3 s**: it walks at **3 m/s** towards its prey, and freezes again mid-stride the moment someone looks.
+- Its joints **creak** while it moves (and clack when it freezes): listen to know where it is.
+- It opens doors only while unseen (it pushes them as it walks).
+
+## Hunting
+- It hunts the same player for **40 s**, then loses interest for **30 s** (wanders around).
+- **Blow**: 70 damage, knocks the player down for 2.5 s. Looking at it during its 0.28 s swing cancels the blow.
+- After a successful hit it also loses interest (config `BoredAfterHit`).
+
+## Counterplay
+- Frozen, it can be **grabbed** and dragged around.
+- **3 heavy hits** (an object of 2 kg or more hitting it at 4 m/s or more) take it apart: left arm, right arm, then the head (death).
+- **250 HP**, tier 3.
+
+## Spawning
+Part of the game's normal monster draw (config `PoolWeight`, 100 = as likely as a vanilla monster, 0 = never). Optional extra copy on top (`BonusChance`, off by default).
+
+## Debug
+`F4` brings it 4 m in front of you, or spawns it (host only). Off by default: `EnableSpawnKey = true` in the config.
+
+## Configuration
+`BepInEx/config/maxime.repo.mannequin.cfg`: every number above.
+
+## Languages
+The name shown when you grab it follows the game's language, in all 21 languages of R.E.P.O. (English otherwise). Config `[Language] Language` (`Auto` by default) forces one: en, fr, de, es, es-419, it, pt, pt-BR, ru, uk, pl, tr, ja, ko, zh-Hans, zh-Hant, ar, da, fi, sv, th.
+
+| EN | FR | DE | ES | IT | PT | RU | PL | JA | KO | ZH |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mannequin | Mannequin | Gliederpuppe | Maniquí | Manichino | Manequim | Манекен | Manekin | マネキン | 마네킹 | 木头人 |
+
+Spawn managers (e.g. Enemy and Valuable Spawn Manager) list it under its fixed name **Mannequin**, whatever the language.
+
+Translations were made with AI: corrections from native speakers are welcome.
+
+## Made with AI
+
+This mod was created with the help of an AI assistant (**Claude, by Anthropic**): the C# code, the 3D model, textures and animations (all generated in code, no asset bundle, no game files redistributed), the sound effects (synthesized in code; a few of the game's own sounds are also reused at runtime) and this description. The ideas, design choices, balancing and playtesting are mine (Ozzoun) and my friends'. Uploaded with Thunderstore's **AI Generated** category.
+
+Part of the [Monster Collection](https://thunderstore.io/c/repo/p/Ozzoun/MonsterCollection/): 10 new monsters in one install.

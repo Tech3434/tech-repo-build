@@ -1,0 +1,12 @@
+## 1.0.2
+- Fixed: its blows went through tables and furniture (only the distance was checked). A table, a door or heavy furniture (4 kg or more) between you and it now blocks them, crouched or crawling included, and after 3 s unable to reach you it gives up.
+- Fixed: it never detected the ceilings, so it ignored the real room heights.
+
+## 1.0.1
+- Fixed: its prize chute ("PRIX") could be placed 1.5 m under the floor, only the sign showing.
+- Better at leaving rooms: it looks ahead along its path for low door frames, and drops to its lowest height for 4 s when it gets stuck.
+- The name shown when you grab it is still translated, but its internal name no longer changes with the language: spawn managers (e.g. Enemy and Valuable Spawn Manager) always list it as **Pince**, so disabling it keeps working when the game language changes.
+- Checked against the R.E.P.O. update of 23 November 2026.
+
+## 1.0.0
+- First release.

@@ -1,0 +1,10 @@
+{
+  "name": "RepoMutantEnemies",
+  "version_number": "2.1.0",
+  "website_url": "",
+  "description": "Every R.E.P.O. enemy gets a mutant: 31 with new attacks, traps and AI. 2.1.0: new Ambush Bug and Dullahan, fairer Robe, reworked Shadow Child and Pony, less stutter. Send ideas via the README form! 日本語対応・変異体案も募集中！",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}

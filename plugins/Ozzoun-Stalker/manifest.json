@@ -1,0 +1,10 @@
+{
+  "name": "Stalker",
+  "version_number": "1.0.2",
+  "website_url": "",
+  "description": "Stalker (Le Traqueur): a blind armoured hunter. When it scans, stand still. It pounces 8 m and pins you.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}

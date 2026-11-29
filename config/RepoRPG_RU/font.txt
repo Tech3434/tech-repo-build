@@ -1,4 +1,4 @@
-RepoRPG RU 0.2.2 - шрифт меню
+RepoRPG RU 0.2.3 - шрифт меню
 
 папка шрифта: D:\Games\steam\steamapps\common\REPO\BepInEx\plugins\Ilya_lis-RepoRPG_RU\font
 попытка 1: набор ресурсов Unity RepoRPG_RU.bundle

@@ -1,19 +1,19 @@
 RepoRPG RU 0.2.2 - отчёт о последней сборке перевода
 оригинал: D:\Games\steam\steamapps\common\REPO\BepInEx\plugins\ExtraCreamyMilk-RepoRPG\RepoRPG.dll  (версия 1.0.100)
 копия:    версия 1.0.100.1
-словарь:  10090 записей из 1 файлов, отклонено 0
+словарь:  10093 записей из 1 файлов, отклонено 41
 методов: 5481, строковых литералов: 17666
-заменено в коде: 3277 (из них по области: 706)
-не тронуто (идентификатор/ключ/лог): 683
+заменено в коде: 3272 (из них по области: 702)
+не тронуто (идентификатор/ключ/лог): 680
 оставлено на перевод при выводе (одиночные слова): 667
 оставлено на перевод при выводе (мод узнаёт эти тексты по словам): 30  [проверок текста в моде: 87]
 оставлено на перевод при выводе (часть составной фразы, которую нельзя заменить целиком): 2
-не тронуто (исключённые типы): 291
+не тронуто (исключённые типы): 289
 точек перевода при выводе: 30 + 16 в местах вызова, правил без цели: 0
 шрифт меню: мест, где мод теперь спрашивает шрифт у русификатора: 1, правил без цели: 0  (что из этого вышло в игре - в font.txt рядом с этим файлом)
 данные (JSON): заменено 943 значений в 2 файлах
 перечисления в константах: известно 1, запрошено 1; обращений к чужим сборкам: 0
-записей словаря, не найденных в коде этой версии: 593
+записей словаря, не найденных в коде этой версии: 590
 
 --- подробности ---
 left to display time (single word, RepoRPG.Game::Get#1): RpgRuntime::ScanCharger  "grabbed"
@@ -1125,8 +1125,6 @@ kept, used as id (RepoRPG.ClassHost::Refuse): ClassHost::Provoke  "Look at a mon
 kept, used as id (RepoRPG.ClassHost::Refuse): ClassHost::Provoke  "Look at a monster to provoke it"
 kept, used as id (RepoRPG.ClassHost::Refuse): ClassHost::Provoke  "That monster can't be provoked"
 kept, used as id (RepoRPG.ClassHost::Refuse): ClassHost::Provoke  "No monster nearby to provoke"
-kept, log/network (RepoRPG.Net::SendNotice): ClassHost::Provoke  "Provoked: two monsters vs {0} ({1:0}s)"
-kept, log/network (RepoRPG.Net::SendNotice): ClassHost::Provoke  "Provoked: {0} vs {1} ({2:0}s)"
 kept, used as id (RepoRPG.Scrap::HostGrant): ClassHost::EndFight  "Prize Money"
 kept, log/network (RepoRPG.Net::SendNotice): ClassHost::GearOnHolding  "Prospecting: +{0:0}% value"
 kept, log/network (RepoRPG.Net::SendNotice): ClassHost::GearLossFactor  "Padding Kit: no value lost ({0} left)"
@@ -1165,7 +1163,6 @@ skipped (excluded type): ClassHost::HostCartRecharge  "No battery in cart"
 skipped (excluded type): ClassHost::HostCartRecharge  "Gun recharged from cart (+{0:0}%)"
 kept, used as id (RepoRPG.ClassHost::Refuse): ClassHost::Pacify  "No monster in sight to pacify"
 kept, log/network (RepoRPG.Net::SendNotice): ClassHost::Pacify  "Pacified {0} monsters for {1:0}s"
-kept, log/network (RepoRPG.Net::SendNotice): ClassHost::Pacify  "Pacified {0} for {1:0}s"
 kept, used as id (RepoRPG.ClassHost::Refuse): ClassHost::Yank  "Nothing to hook there"
 kept, used as id (RepoRPG.ClassHost::Refuse): ClassHost::Yank  "Out of the Hook's reach"
 kept, used as id (RepoRPG.ClassHost::Refuse): ClassHost::Yank  "Too heavy to yank"
@@ -1549,8 +1546,6 @@ left to display time (single word, stfld): SeasonFile::.ctor  "Endless"
 left to display time (single word, stfld): Season::Load  "Endless"
 left to display time (single word, ret): Season::ChapterName  "Endless"
 left to display time (the mod tests texts with Contains("Chapter ") in RpgRuntime::RunStatusChips): Season::ChapterLabel  "Chapter {0}/{1}"
-skipped (excluded type): Season::HostTick  " and calls "
-skipped (excluded type): Season::HostTick  " to its side!"
 skipped (excluded type): SettingsSync::.cctor  "Healing"
 skipped (excluded type): SettingsSync::.cctor  "Perks"
 skipped (excluded type): SettingsSync::.cctor  "Contracts"
@@ -2050,8 +2045,6 @@ left to display time (another piece of the same sentence stays as it is): ClassH
   Rush Fee
   Drop Pad delivered: ${0:N0} with the haul
   That monster can't be provoked
-  Provoked: {0} vs {1} ({2:0}s)
-  Provoked: two monsters vs {0} ({1:0}s)
   Prize Money
   Prospecting: +{0:0}% value
   Padding Kit: no value lost ({0} left)
@@ -2081,7 +2074,6 @@ left to display time (another piece of the same sentence stays as it is): ClassH
   This weapon has no battery
   No cart close enough
   Gun recharged from cart (+{0:0}%)
-  Pacified {0} for {1:0}s
   Pacified {0} monsters for {1:0}s
   No monster in sight to pacify
   Nothing to hook there

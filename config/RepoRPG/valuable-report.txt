@@ -1,5 +1,5 @@
 RepoRPG valuable values (1.0.100). Normalize on, up to 1,5x vanilla's top value per size, value multiplier x1, leave alone: ''.
-Catalog built from the levels' valuable lists (192 entries, 1,7 s).
+Catalog built from the levels' valuable lists (192 entries, 1,5 s).
 Vanilla top value per size: Tiny $3 000, Small $5 000, Medium $7 500, Big $12 000, Wide $50 000, Tall $45 000, Very tall $50 000.
 
 Valuable | Source | Size | Value range | After | Factor | Why

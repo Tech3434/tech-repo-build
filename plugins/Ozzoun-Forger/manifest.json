@@ -1,0 +1,10 @@
+{
+  "name": "Forger",
+  "version_number": "1.0.1",
+  "website_url": "",
+  "description": "Forger (Le Faussaire): a mimic disguised as a valuable vase. Grab it and it bites back.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}
