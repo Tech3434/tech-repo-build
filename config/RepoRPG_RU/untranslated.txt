@@ -1,1 +1,23 @@
 # RepoRPG RU 0.2.3 - тексты мода, которые остались английскими (целиком или частично; «~» - частично). С каждой новой версией русификатора файл начинается заново.
+Midzuhico
+Tau
+paw66407
+Krabinator3000
+Dark Mac
+WASD
+ENTER
+ESC
+REPORPG
+~ Очков характеристик на трату: <b>0</b>   <color=#73ff66>(2 applying...)</color>    <color=#9a9ca0>Потрачено: 34</color>     Билд: Balanced → <color=#ffd75a>Spellslinger</color>  =>  Очков характеристик на трату: <b>0</b>   <color=#73ff66>(2 applying...)</color>    <color=#9a9ca0>Потрачено: 34</color>     Билд: Сбалансированный → <color=#ffd75a>Чародей</color>
+~ Очков характеристик на трату: <b>0</b>   <color=#73ff66>(2 applying...)</color>    <color=#b1b3ba>Потрачено: 34</color>     Билд: Сбалансированный → <color=#ffd75a>Чародей</color>
+~ Очков характеристик на трату: <b>0</b>   <color=#73ff66>(2 applying...)</color>    <color=#9a9ca0>Потрачено: 36</color>     Билд: <color=#ffd75a>Spellslinger</color>  =>  Очков характеристик на трату: <b>0</b>   <color=#73ff66>(2 applying...)</color>    <color=#9a9ca0>Потрачено: 36</color>     Билд: <color=#ffd75a>Чародей</color>
+~ Очков характеристик на трату: <b>0</b>   <color=#73ff66>(2 applying...)</color>    <color=#b1b3ba>Потрачено: 36</color>     Билд: <color=#ffd75a>Чародей</color>
+~ Модификатор карты: Blackout (The lights are dimmed; Monsters 12% slower, XP +10%)  =>  Модификатор карты: Затемнение (Свет приглушён; Монстры 12% slower, Опыт +10%)
+~ Модификатор карты: Затемнение (Свет приглушён; Монстры 12% slower, Опыт +10%)
+paw66407  (Gambler)
+~ Уровень закончился раньше, чем сыграла ваша ставка. paw66407 lost the bet (-2 Scrap)
+~ Модификатор карты: Supply Drop (Monsters +10%; A supply crate falls mid-level (worth extra))
+PRIESTTECH
+TAU
+PAW66407
+KRABINATOR3000

@@ -1,0 +1,9 @@
+{
+  "name": "Something",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Mimic: a tiny parasite disguised as a small valuable. Pick it up and it jumps on you, chittering to call other monsters. Only another player can pull it off.",
+  "dependencies": [
+    "Zehs-REPOLib-4.5.1"
+  ]
+}
