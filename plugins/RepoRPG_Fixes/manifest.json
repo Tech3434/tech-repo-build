@@ -1,0 +1,10 @@
+{
+  "name": "RepoRPG_Fixes",
+  "version_number": "2.0.0",
+  "website_url": "",
+  "description": "Fixes for RepoRPG: the Medic's ally heal (non-host), the Demolitionist's ability being silently refused, contract credit for carts and valuable boxes, shop reputation rewards, and the Undertaker reviving the head you hold.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "ExtraCreamyMilk-RepoRPG-1.0.100"
+  ]
+}
