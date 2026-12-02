@@ -1,7 +1,7 @@
 {
   "name": "Bride",
-  "version_number": "1.0.3",
-  "website_url": "",
+  "version_number": "1.1.0",
+  "website_url": "https://discord.gg/fNMz8DH83Z",
   "description": "Bride (La Mariée): a banshee bride. Whoever touched her bouquet last is the chosen one. Her touch takes you to her chapel.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100",

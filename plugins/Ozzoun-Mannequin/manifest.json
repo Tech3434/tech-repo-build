@@ -1,7 +1,7 @@
 {
   "name": "Mannequin",
-  "version_number": "1.0.2",
-  "website_url": "",
+  "version_number": "1.1.0",
+  "website_url": "https://discord.gg/fNMz8DH83Z",
   "description": "Mannequin (Le Mannequin): a wooden tailor's mannequin that only moves when nobody looks at it. 70 damage and a knockdown.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100",

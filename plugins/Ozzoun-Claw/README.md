@@ -2,12 +2,16 @@
 
 A new monster for R.E.P.O.: a fairground claw machine riding rails just under the ceiling, all neon and light bulbs, playing a little arcade tune while it moves. You hear it before you see it. It lays its rail on the ceiling wherever it goes, so its territory shows.
 
+> 💬 **Feedback, bugs, ideas?** Come tell us on Discord: [discord.gg/fNMz8DH83Z](https://discord.gg/fNMz8DH83Z)
+
 ## The grab
 - Picks a **player in sight** or the **biggest valuable** within **10 m** (65% player / 35% loot when both are there).
 - **Warning**: neons turn red and it beeps **3 times** (1.2 s), then the claw drops at **6 m/s**.
 - **35%** of catches slip out after a short lift (1-1.5 m), like a rigged arcade claw: "game over" jingle.
 - Otherwise it lifts its catch up to **6 m** (less under a lower ceiling) and carries it at **3 m/s** to **another monster** within 40 m, or to its **prize chute**: a neon "PRIX" hatch in a far room. Then it lets go.
-- **Drop damage**: 8 x height, 15 to 50 (6 m = 48); nothing under 2 m.
+- **Pinch**: the claw closing on a player hurts once, **10 damage**, even if they slip out afterwards.
+- **Prize chute**: a player delivered into the "PRIX" hatch is slammed down into it: **20 damage** on landing (or the drop damage if higher). A full catch costs **30** under a normal ceiling.
+- **Drop damage**: dropped anywhere else from **2 m** or more, 8 x height, 15 to 50 (6 m = 48).
 - **6 s** cooldown between catches.
 
 ## Counterplay
@@ -33,7 +37,7 @@ The name shown when you grab it follows the game's language, in all 21 languages
 
 Spawn managers (e.g. Enemy and Valuable Spawn Manager) list it under its fixed name **Pince**, whatever the language.
 
-Translations were made with AI: corrections from native speakers are welcome.
+Translations were made with AI: corrections from native speakers are welcome on the [Discord](https://discord.gg/fNMz8DH83Z).
 
 ## Made with AI
 

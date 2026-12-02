@@ -1,3 +1,6 @@
+## 1.0.3
+- It now really hurts: before, damage only came from a drop of 2 m or more, which normal ceilings almost never allow, so it mostly just carried players to its prize chute. The claw closing on a player now hurts once (10 damage, config `PinchDamage`), and a player delivered into the "PRIX" hatch is slammed into it (20 damage on landing, `ChuteSlamDamage`, or the drop damage if higher): 30 for a full catch under a normal ceiling.
+
 ## 1.0.2
 - Fixed: its blows went through tables and furniture (only the distance was checked). A table, a door or heavy furniture (4 kg or more) between you and it now blocks them, crouched or crawling included, and after 3 s unable to reach you it gives up.
 - Fixed: it never detected the ceilings, so it ignored the real room heights.

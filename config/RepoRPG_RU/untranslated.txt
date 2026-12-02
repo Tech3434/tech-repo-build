@@ -21,3 +21,8 @@ PRIESTTECH
 TAU
 PAW66407
 KRABINATOR3000
+HUD
+MIDZUHICO
+~ Очков характеристик на трату: <b>0</b>   <color=#73ff66>(2 applying...)</color>    <color=#a3a6ad>Потрачено: 40</color>     Билд: <color=#ffd75a>Чародей</color>
+DARK MAC
+~ ПРОКЛЯТАЯ НАХОДКА: Hungering Edge - +25% weapon damage, and +5% more for each monster killed near you this level (up to +25%). Но: After 45 s without a weapon hit, you lose 1 HP every 3 s until you hit something (never below 10 HP).

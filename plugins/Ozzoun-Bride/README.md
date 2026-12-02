@@ -1,6 +1,8 @@
 # Bride (La Mariée)
 
-A new monster for R.E.P.O.: a ghostly bride in a torn veil, who never found her groom. She has a chapel somewhere in the level.
+A new monster for R.E.P.O.: a corpse bride who never found her groom. Grey-blue gaunt face, glowing pinpoint eyes, black tear streaks and a hanging jaw, long wet black hair under a crown of wilted roses, a long lace-edged veil, a laced corset bodice with a lace ruffle, a folded satin gown under a torn tulle overskirt going grey with mould at the hem, a sash with a big bow, tattered lace cuffs, black nails, a bouquet of dead roses. She has a chapel somewhere in the level.
+
+> 💬 **Feedback, bugs, ideas?** Come tell us on Discord: [discord.gg/fNMz8DH83Z](https://discord.gg/fNMz8DH83Z)
 
 ## The bouquet
 - She throws her **bouquet** at a player in sight within **12 m**. **Whoever touched it last is the chosen one**: hit by it, or walking over it (1 m).
@@ -16,7 +18,7 @@ A new monster for R.E.P.O.: a ghostly bride in a torn veil, who never found her 
 - After **120 s** of pursuit she gives up and vanishes **60 s**.
 
 ## The chapel
-- **Her touch does 50** and takes the chosen one to **her chapel**: a far room she furnishes for herself (carpet aisle with petals, pews, altar with candelabras under a dead-flower arch with cobwebs, four floor candles with real lights, a spectral organ).
+- **Her touch does 50** and takes the chosen one to **her chapel**: a far room she furnishes for herself (carpet aisle with petals, pews, altar with candelabras under a dead-flower arch with cobwebs, four floor candles with real lights, a spectral organ). She clears the room first: its plain furniture (tables, chairs, shelves and what stands on them) disappears for every player, and loot standing there is set down beside the chapel. Doors, cabinets, lights on the walls, traps and the room's structure stay.
 - The victim is **held at the altar 20 s**, bound by ghost ribbons, while **the organ plays** (follow the music).
 - A teammate coming within **2 m** frees them. Afterwards she vanishes **90 s**.
 
@@ -42,7 +44,7 @@ The name shown when you grab it and its on-screen messages follow the game's lan
 
 Spawn managers (e.g. Enemy and Valuable Spawn Manager) list it under its fixed name **Mariee**, whatever the language.
 
-Translations were made with AI: corrections from native speakers are welcome.
+Translations were made with AI: corrections from native speakers are welcome on the [Discord](https://discord.gg/fNMz8DH83Z).
 
 ## Made with AI
 

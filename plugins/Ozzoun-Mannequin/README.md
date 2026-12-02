@@ -1,6 +1,8 @@
 # Mannequin (Le Mannequin)
 
-A new monster for R.E.P.O.: a life-size articulated wooden mannequin (1.9 m), faceless, with brass ball joints. It never moves while someone is looking at it.
+A new monster for R.E.P.O.: a life-size antique tailor's mannequin (1.9 m) in aged carved beech, with walnut ball joints on brass hinge pins, fully articulated fingers and a cracked egg head carved with the faint hint of a face. A torn muslin toile is still pinned to its chest, a measuring tape hangs round its neck, a price tag dangles from its wrist. It never moves while someone is looking at it.
+
+> 💬 **Feedback, bugs, ideas?** Come tell us on Discord: [discord.gg/fNMz8DH83Z](https://discord.gg/fNMz8DH83Z)
 
 ## Watching
 - It is **frozen** as long as at least one player looks at it: within **40 degrees** of the centre of their screen, within **20 m**, with a clear line of sight to its head, chest or knee.
@@ -14,7 +16,7 @@ A new monster for R.E.P.O.: a life-size articulated wooden mannequin (1.9 m), fa
 - After a successful hit it also loses interest (config `BoredAfterHit`).
 
 ## Counterplay
-- Frozen, it can be **grabbed** and dragged around.
+- Frozen, **one player** can **grab and carry it** with the beam (no tug-of-war needed). It shakes free after **10 s** (longer when several players hold it).
 - **3 heavy hits** (an object of 2 kg or more hitting it at 4 m/s or more) take it apart: left arm, right arm, then the head (death).
 - **250 HP**, tier 3.
 
@@ -36,7 +38,7 @@ The name shown when you grab it follows the game's language, in all 21 languages
 
 Spawn managers (e.g. Enemy and Valuable Spawn Manager) list it under its fixed name **Mannequin**, whatever the language.
 
-Translations were made with AI: corrections from native speakers are welcome.
+Translations were made with AI: corrections from native speakers are welcome on the [Discord](https://discord.gg/fNMz8DH83Z).
 
 ## Made with AI
 

@@ -1,3 +1,6 @@
+## 1.0.3
+- The page now links to our Discord for feedback, bug reports and ideas. No gameplay change.
+
 ## 1.0.2
 - Fixed: its blows went through tables and furniture (only the distance was checked). A table, a door or heavy furniture (4 kg or more) between you and it now blocks them, crouched or crawling included, and after 3 s unable to reach you it gives up.
 

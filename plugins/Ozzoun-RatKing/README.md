@@ -1,6 +1,8 @@
 # Rat King (Le Roi des rats)
 
-A new monster for R.E.P.O.: a writhing knot of rats tied by their tails. It lives inside the walls: invisible and untouchable most of the time. You hear it scratch and squeak.
+A new monster for R.E.P.O.: two dozen sewer rats whose tails are knotted into one filthy tangle, the biggest one on top wearing a tiny tarnished crown. Red beady eyes, whiskers, bared yellow teeth. It lives inside the walls: invisible and untouchable most of the time. You hear it scratch and squeak.
+
+> 💬 **Feedback, bugs, ideas?** Come tell us on Discord: [discord.gg/fNMz8DH83Z](https://discord.gg/fNMz8DH83Z)
 
 ## The waves
 - A wave starts only when a player is within **15 m** of the king, never within **20 m of the truck**, at most every **60 to 90 s** (first one at least 20 s after it appears).
@@ -10,7 +12,9 @@ A new monster for R.E.P.O.: a writhing knot of rats tied by their tails. It live
 - The rats ignore objects (nothing gets pushed or broken).
 
 ## Counterplay
-- The king stays **out of its wall during the wave and 6 s after it**: the only moment it can be hit. It cannot be grabbed (the rats wriggle free).
+- The king stays **out of its wall during the wave and 6 s after it**: the only moment it can be hit.
+- While it is out, **one player can grab and carry it** with the beam (it is small). Held, it cannot get back into its wall; it wriggles free after **5 s** (longer when several players hold it).
+- When its time out is over, or as soon as it is let go, it **scurries to the nearest wall and burrows into it** (into the floor if there is no wall around).
 - **120 HP**, tier 2. Killed, no more waves until it comes back like any monster.
 
 ## Spawning
@@ -31,7 +35,7 @@ The name shown when you grab it follows the game's language, in all 21 languages
 
 Spawn managers (e.g. Enemy and Valuable Spawn Manager) list it under its fixed name **Roi des rats**, whatever the language.
 
-Translations were made with AI: corrections from native speakers are welcome.
+Translations were made with AI: corrections from native speakers are welcome on the [Discord](https://discord.gg/fNMz8DH83Z).
 
 ## Made with AI
 

@@ -1,7 +1,7 @@
 {
   "name": "Librarian",
-  "version_number": "1.0.2",
-  "website_url": "",
+  "version_number": "1.0.3",
+  "website_url": "https://discord.gg/fNMz8DH83Z",
   "description": "Librarian (La Bibliothécaire): a librarian robot that hears only voice chat. Shhh... then she charges and gags you.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100",

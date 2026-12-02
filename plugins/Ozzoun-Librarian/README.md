@@ -2,6 +2,8 @@
 
 A new monster for R.E.P.O.: a hunched librarian robot in a mustard cardigan and tweed skirt, half-moon glasses on a chain, a bun with a pencil through it and two brass ear trumpets. She pushes a squeaky book cart through the quiet parts of the level: you hear her coming.
 
+> 💬 **Feedback, bugs, ideas?** Come tell us on Discord: [discord.gg/fNMz8DH83Z](https://discord.gg/fNMz8DH83Z)
+
 - **Hearing**: she hears ONLY voice chat, through walls, within 20 m. The threshold is 60 dB (the level at which vanilla monsters start to hear a standing player). Whispering is safe.
 - **First offence**: "Chhhut..." heard by everyone, finger on her lips, ear trumpets turned toward you.
 - **Again within 10 s**: she charges at 7 m/s, cart first, eyes turning red, and gags you: dictionary slam (40 damage), muted for everyone for 60 s, tape cross on your face.
@@ -28,7 +30,7 @@ The name shown when you grab it and its on-screen messages follow the game's lan
 
 Spawn managers (e.g. Enemy and Valuable Spawn Manager) list it under its fixed name **Bibliothecaire**, whatever the language.
 
-Translations were made with AI: corrections from native speakers are welcome.
+Translations were made with AI: corrections from native speakers are welcome on the [Discord](https://discord.gg/fNMz8DH83Z).
 
 ## Made with AI
 

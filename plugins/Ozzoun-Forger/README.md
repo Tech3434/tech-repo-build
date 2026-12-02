@@ -2,6 +2,8 @@
 
 A new monster for R.E.P.O.: a mimic disguised as a valuable blue-and-white vase.
 
+> 💬 **Feedback, bugs, ideas?** Come tell us on Discord: [discord.gg/fNMz8DH83Z](https://discord.gg/fNMz8DH83Z)
+
 - **Disguised**: it sits among the loot, gets "discovered" with the same white frame as real valuables, shows up as a valuable dot on the map, behaves like a loose object (push it, knock it over) and shows a juicy fake price (4,000-9,000 $) when grabbed. Mods that detect monsters (e.g. FlashlightRework's flicker) do not see it. Tells: it breathes very slightly, and every 9-18 s its lid clinks on its own.
 - **Reveal**: hold it for 0.35 s (or hit it) and the jaws snap open, yanking the grabber in and biting (20 damage).
 - **Hunt**: its map dot vanishes and it hops after its target for 9 s (4.2 m/s), biting on contact. It leaps over steps, rims and low obstacles, and pounces at players standing on crates or behind low walls. Then it closes up and pretends to be a vase again.
@@ -25,7 +27,7 @@ The name shown when you grab it follows the game's language, in all 21 languages
 
 Spawn managers (e.g. Enemy and Valuable Spawn Manager) list it under its fixed name **Faussaire**, whatever the language.
 
-Translations were made with AI: corrections from native speakers are welcome.
+Translations were made with AI: corrections from native speakers are welcome on the [Discord](https://discord.gg/fNMz8DH83Z).
 
 ## Made with AI
 

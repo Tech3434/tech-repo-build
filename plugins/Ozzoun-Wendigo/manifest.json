@@ -1,7 +1,7 @@
 {
   "name": "Wendigo",
-  "version_number": "1.0.2",
-  "website_url": "",
+  "version_number": "1.1.0",
+  "website_url": "https://discord.gg/fNMz8DH83Z",
   "description": "Wendigo (Le Wendigo): hears your footsteps through walls, hunts you down, and its gaze freezes you solid. Crouch, hide, break its sight.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100",

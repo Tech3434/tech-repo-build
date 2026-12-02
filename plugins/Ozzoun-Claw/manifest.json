@@ -1,7 +1,7 @@
 {
   "name": "Claw",
-  "version_number": "1.0.2",
-  "website_url": "",
+  "version_number": "1.0.3",
+  "website_url": "https://discord.gg/fNMz8DH83Z",
   "description": "Claw (La Pince): a fairground claw machine on ceiling rails. It grabs a player or your biggest loot, lifts it 6 m and drops it.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100",

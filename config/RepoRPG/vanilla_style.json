@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "probedUtc": "2026-11-29T21:08:38.7100824Z",
+  "probedUtc": "2026-12-01T19:49:16.4744485Z",
   "accent": "#ff0020",
   "text": "#ffffff",
   "muted": "#606060",
-  "panel": "#ff00088f",
+  "panel": "#ff00008f",
   "shadow": "#00000060",
   "shadowOffset": 1,
   "font": "Teko-VariableFont_wght SDF 1",
@@ -20,15 +20,15 @@
     "#ffff00ff x3",
     "#606060ff x3",
     "#58ff70ff x2",
-    "#ff8f00ff x2",
     "#20ff00ff x2",
-    "#00ff10ff x1",
-    "#00a728ff x1"
+    "#ff8f00ff x2",
+    "#ff0000ff x1",
+    "#ffef008f x1"
   ],
   "panelColors": [
-    "#ff00088f x1",
     "#ff00008f x1",
-    "#ff002080 x1"
+    "#ff002080 x1",
+    "#ff00088f x1"
   ],
   "sounds": [
     "MenuEffectHover",

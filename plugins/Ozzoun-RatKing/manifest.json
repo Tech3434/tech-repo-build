@@ -1,7 +1,7 @@
 {
   "name": "RatKing",
-  "version_number": "1.0.2",
-  "website_url": "",
+  "version_number": "1.1.0",
+  "website_url": "https://discord.gg/fNMz8DH83Z",
   "description": "Rat King (Le Roi des rats): a knot of rats living in the walls. It sends waves of rats at you, then must show itself.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100",

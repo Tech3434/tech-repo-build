@@ -1,3 +1,69 @@
+# 2.1.2
+
+- **Orb price multiplier adjustment:** Kept standard mutant orbs at **1.5×** original value (unchanged from 2.1.0) and set **Big Bang**'s raid boss orb multiplier to **2.5×** (replacing 2.1.1's `2.5×` / `4.0×` values).
+- Restored the Thunderstore `manifest.json` summary line linking users to the mutant idea submission form (`Send ideas via the README form! 日本語対応・変異体案も募集中！`).
+
+## 日本語
+
+# 2.1.2
+
+- **変異体オーブの価格倍率を見直し：** 通常の変異体オーブの価格倍率を **1.5倍**（2.1.0 以前と同じ値）に戻し、レイドボス「ビッグバン」のオーブ倍率を **2.5倍** へ調整しました（2.1.1 の 2.5倍／4.0倍 から変更）。
+- Thunderstore の `manifest.json` 説明文に、README の変異体案募集フォーム案内（`Send ideas via the README form! 日本語対応・変異体案も募集中！`）を戻しました。
+
+# 2.1.1
+
+- **Added Gravekeeper (`墓守`, ID 48), a second Headgrab mutant (`32` total natural mutants):**
+  - Uses dedicated stealth AI that actively monitors living players' gaze cones and line of sight, muting its footsteps, stinger, audio, and mutant aura while unrevealed and routing through covered waypoints.
+  - Hunts down dropped `EnemyValuable` orbs (`1.65 m` grab reach), carries them to secluded spots away from players (`>= 10 m`), and channels an interruptible `4.5 s` resurrection ritual (`14 s` cooldown) to revive the orb's original fallen enemy (normal enemies return as normal, mutants return as that mutant) with `GravekeeperRisenBuff` (`1.20×` speed for `18 s`, `2.5 s` initial stun immunity). Dealing `>= 25` damage, stunning Gravekeeper, or grabbing the orb back interrupts the carry/ritual.
+  - Also uses Phantom Lure sound decoys (`9.5 s` cooldown), Light-Snuff Backstab Ambush (`26` damage when striking from behind within `3.25 m`, `8.0 s` cooldown), and Soul-Smoke Vanish (`6.5 m/s` sprint for `2.4 s`, `10 s` cooldown) when caught at close range, complete with custom 3D spectral hood/lantern/tombstone visuals and orb motif.
+- **Reworked Switchblade (Chef, ID 42):**
+  - Replaced the conditional environment-hook mechanic with an aggressive Iai duel kit: a red-gold **Iai Draw** tell (`0.62 s`) into a blazing `15.5 m/s` flash-dash slash (`28` damage, `2.4–7.4 m` span), automatic **Wall-Ricochet & Reversal Cut** (`0.38 s` tell, `26` damage) when striking walls/doors or rebounding mid-combo, **Crimson X-Wave** twin slash projectiles (`0.48 s` tell, `11.5 m/s`, `7.2 m` range, `24` damage) alongside a `20` damage `2.85 m` landing whirlwind, **Blade Parry** against light attacks (`<= 30` damage -> `0.50` resistance & rapid riposte, `4.5 s` cooldown), and custom 3D forged cleaver / crest / crescent slash art.
+- **Reworked Ringmaster (Clown) final beam barrage (`ClownDeath`):**
+  - Completely removed all inward pull forces from its death throes and replaced it with a lethal cover-respecting 5-ray 3-layer rapid laser barrage (`22` damage per hit across up to `14` volleys over its `2.85 s` collapse).
+- **Buffed four underperforming mutants:**
+  - **Fusebell (Bella):** Up to `6` active cross bombs (`2.6 s` fast / `5.9 s` relay fuses, `34` cross damage, `0.78 s` bell / `0.52 s` chain warnings), aggressive retaliation and post-blast rushes, and sharper fuse-relay zoning.
+  - **Railgun (Rugrat):** When unarmed near living players (`<= 13.0 m`), aggressively sprints away (`7.2 m/s`) while scanning within `18.0 m` to scavenge valuables, weapons, carts/vehicles, or **already-detached doors** (intact hinged doors remain untouched).
+  - **Rupture (Trudge):** Clamps incoming stuns (`0.55×` duration, max `2.0 s` first / `1.25 s` repeat within `14.0 s`), gains `7.0 s` **Seismic Poise** stun immunity (`0.25` damage resistance) plus a `3.8 m` (`20` damage) **Rebound Shockwave** on stun recovery, and gains `0.30` resistance during leap slams.
+  - **Hijacker (Hidden):** **Phantom Cloak** suppresses its mutant aura while unrevealed and not hauling a cart; **Shadow-Slip Counter-Blink** teleports to cover on hurt with `0.60` resistance (`0.75 s`) and flashlight flicker; **Grab-Breakaway Jolt** deals `12` damage (`4.2 m` knockback + instant blink) when grabbed unstunned (`6.5 s` cooldown); snatch damage increased to `25`.
+- **HP balance tweak for heavy enemies (`MutantHealthRules`):** Mutants on base enemies with `>= 350` base HP now scale at **1.25×** instead of `1.5×` (lighter enemies remain `1.5×`, and Big Bang keeps its raid formula).
+- **Big Bang (Banger) full Dreadnought raid boss remake:**
+  - **Playable raid size (`3.4×` scale) & doorway/stair navigation:** Scaled down from `6×` (~3.7 m tall, too wide/tall to pass many rooms) to `3.4×` (~2.09 m tall, ~0.53 m radius) and fitted with step-tolerant slide checks + obstacle smashing so it moves smoothly through standard doorways, corridors, and stairs while keeping its Dreadnought armor rig (crown, ram brow, dorsal reactor with dual spinning core rings, twin mortar pods, jaw guard, mouth plasma core, ember particles, and live uGUI boss HUD).
+  - **No longer an unrewarding HP sponge, and can no longer be lifted and killed:** HP is tuned to **750 solo** (`+300` per additional living player) with faster, tighter attack cadences and anti-cheese close-range headbutts/scatter. Mass is locked at **45 kg** (`grabForceNeeded = 999`, `stunMassOverride = false`, `impactHurt = false`) and re-enforced in `FixedUpdate` even while stunned so players cannot pick it up and slam/drop it to death.
+  - **Wall-Crash & Exposed Core risk-reward combat:** Gains three escalating phases, super-armor (`0.45` damage resistance) during Phase Shift / Supernova chant, jumpable expanding shockwaves, thermobaric fissure novae, Phase-1 BreachLeap gap-closer, and **Core Exposed (`1.75×` damage taken)** punish windows triggered for `3.5 s` whenever Big Bang crashes into a wall (`75` self-damage + stagger) or overheats after Nova / Supernova (`2.2 s` / `3.2 s`).
+- **Higher Mutant Orb rewards:** Increased the mutant orb price multiplier from **1.5×** to **2.5×** for all standard mutants, and gave **Big Bang** a dedicated **4.0×** raid boss orb multiplier.
+- **Slight Skullblaster nerf:** Reduced extra health multiplier (`3.85×` -> `3.10×`), beam damage (`65` -> `52`), beam radius (`0.48 m` -> `0.42 m`), snap speed (`12.6` -> `11.0 m/s`), and slightly lengthened windups (`0.65/0.46 s` -> `0.76/0.56 s`) and salvo cooldown (`1.10 s` -> `1.55 s`).
+- **Mutant orientation/facing fixes:** Added safe planar facing helpers (`World.SafeLook` / `World.FlatLook`) and fixed edge-case backward/twisted/upended rotations across Ronin, Redline Samurai, Ringmaster, Ambush Bug, Pickpocket, Rupture, Trickster, Silkweaver, Singularity, Broodspitter, Mindward, and Dullahan. Also fixed a 1-frame delay on `RobeHaunt` solo-speed synchronization.
+- **Eliminated first-time encounter/death stutter on Threadwraith (Robe) and Singularity (Bowtie):** Prewarmed Threadwraith doll models/audio/shaders on spawn, trimmed `RobePlacement` shortlists & cached room queries, and prewarmed `PonyDeathProjection` assets/reflection/clips on Singularity & Ringmaster spawn. Replaced blind `PrefabRef.Prefab` iteration across `NativeSounds`, `MutationCatalog`, `MutationSelection`, `DeadeyeArt`, `NativeTell`, `BatteryCrystal`, `MeltdownDeathHeads`, `BigBangPopulation`, `NativeElectricVisual`, and legacy helpers with cached targeted lookups.
+- **Faster level loading at higher levels:** Removed unconditional per-scene boss/complex warmups and unused desert animatronic scans from scene load, deduplicated procedural shader warmup to once per process, made `FenrirIce` `Physics.ContactModifyEvent` subscription active only while ice tiles exist, and pruned static collections on `sceneUnloaded`.
+
+## 日本語
+
+# 2.1.1
+
+- **新規ヘッドグラブ第2変異体「墓守（Gravekeeper / ID 48）」を追加（自然出現全32種）：**
+  - 生存プレイヤーの視界コーンと射線を常に監視して回避する専用ステルスAIを搭載し、未発覚中は足音・出現音・オーラを消して遮蔽物沿いに移動します。
+  - 落ちている敵のオーブ（`EnemyValuable`、取得距離 `1.65 m`）を奪ってプレイヤーから離れた場所（`10 m` 以上）へ運び、中断可能な `4.5 秒` の蘇生儀式（CT `14 秒`）で、そのオーブを落とした元の敵（通常敵なら通常敵、変異体ならその変異体）を「`GravekeeperRisenBuff`（`18 秒` 間速度 `1.20 倍`・開始 `2.5 秒` スタン無効）」付きで蘇生させます。運搬・儀式中に `25` 以上のダメージを与える・スタンさせる・オーブを掴み返すと中断できます。
+  - 偽の物音で誘導するファントムルアー（CT `9.5 秒`）、ライト明滅付きの背後奇襲バックスタブ（背後 `3.25 m` 以内・`26` ダメージ・CT `8.0 秒`）、近距離で見つかった際のソウル・スモーク逃走（`6.5 m/s` ダッシュ `2.4 秒`）に加え、フード・ランタン・墓石などの専用3D造形と専用オーブを備えています。
+- **返し刃（カエルシェフ / ID 42）を全面リワーク：**
+  - 柱や扉への依存を廃し、スタイリッシュな居合剣士仕様へ刷新。赤金の納刀構え（`0.62 秒`）からの超高速 **居合フラッシュ斬り**（`15.5 m/s`・`28` ダメージ）、壁や扉への衝突・斬り返しで跳ねる **壁反射＆リバーサル斬り**（予告 `0.38 秒`・`26` ダメージ）、通常着地の回転斬り（`2.85 m`・`20` ダメージ）に加えて飛ぶ **真紅X字斬撃波**（予告 `0.48 秒`・射程 `7.2 m`・`24` ダメージ）、軽攻撃を受け流す **ブレードパリィ**（`30` ダメージ以下を `0.50` 軽減＋即時カウンター）と専用3D鍛造包丁リグを実装しました。
+- **座長（ピエロ）の最期ビーム乱射を調整：**
+  - 倒される際のビーム乱射から **引き寄せ効果を完全に撤廃** し、代わりに射線遮蔽が効く高密度の5方向3層レーザー乱射（最大 `14` 連射・各ヒット `22` ダメージ）へ作り直しました。
+- **弱め・対処されやすかった4体の変異体を大幅強化：**
+  - **導火鈴（ベラ）：** 十字爆弾の最大設置数を `6` 個へ増やし（通常導火線 `5.9 秒`／即応 `2.6 秒`・ベル予告 `0.78 秒`・連鎖予告 `0.52 秒`・威力 `34`）、被弾時・爆破後の突進ラッシュを追加しました。
+  - **レールガン（赤ん坊）：** 何も持っていない状態でプレイヤーから `13.0 m` 以内に近づかれると爆速（`7.2 m/s`）で逃げ回りながら周囲 `18.0 m` の貴重品・武器・カート/車両・**すでに外れている扉**（まだ蝶番が付いている扉は対象外）を探して回収・武装します。
+  - **ラプチャー（トラッジ）：** スタン時間短縮（`0.55 倍`・初回最大 `2.0 秒`／`14 秒` 以内の連続は最大 `1.25 秒`）を追加。スタン復帰時に `7.0 秒` の **耐震ポイズ（スタン無効・被ダメ `0.25` 軽減）** と **リバウンド衝撃波**（`3.8 m`・`20` ダメージ＋吹き飛ばし）を放ち、跳躍叩きつけ中も被ダメ `0.30` 軽減が付きます。
+  - **ハイジャッカー（透明人間）：** **ファントム・クローク** により未発覚かつカート運搬中以外は変異オーラを完全消去。掴み誘拐ダメージを `25` へ強化しつつ、被弾時は煙を残して遮蔽物へ瞬間移動する **シャドウ・スリップ反撃ワープ**（`0.60` 軽減・ライト明滅）、非スタン状態で掴まれると電撃ショックで振り払う **グラブ・ブレイクアウェイ**（`4.2 m`・`12` ダメージ＋即座にワープ・CT `6.5 秒`）を獲得しました。
+- **元HP 350以上の大型敵の倍率を調整：** 素の体力が `350` 以上の重い敵が変異した場合、従来の `1.5 倍` ではなく **`1.25 倍`** に抑える調整を入れました（`350` 未満は従来どおり `1.5 倍`、ビッグバンはレイドボス専用式）。
+- **ビッグバン（ドクロ）レイドボスをドレッドノート仕様へ全面リメイク：**
+  - **動ける3.4倍サイズとドア・段差通過の実装：** これまでの6倍サイズ（高さ約3.7mで多くの扉や廊下に引っかかっていた問題）を見直し、**3.4倍**（高さ約2.09m・半径約0.53m）へ再調整。段差・扉枠許容のスライド判定、プロップ/扉破壊、引っかかり時のブリーチ跳躍を加え、ドレッドノート装甲・背面リアクター・迫撃砲・専用ボスHUDの迫力はそのままに標準ドアを問題なく通れるようにしました。
+  - **ダラダラ硬いだけのHPを適正化し、持ち上げ即死を完全に禁止：** HPを **ソロ750**（生存者1人追加ごとに+300）へ調整する代わりに攻撃テンポを改善。さらに質量を **45kg** 固定、`grabForceNeeded = 999`、`stunMassOverride = false`、`impactHurt = false` とし、スタン中も含めて `FixedUpdate` で毎ステップ強制維持するため、持ち上げて地面へ叩きつけて倒すことはできなくなりました。
+  - **装甲＆炉心露出（弱点1.75倍）の新ギミック：** 3段階フェーズ進行、フェーズ移行・大技中のスーパーアーマー（被ダメ軽減 `0.45`）、ジャンプ回避可能なリング衝撃波、熱圧亀裂ノヴァ、フェーズ1からのブリーチ跳躍、壁激突による **75自爆ダメージ＋3.5秒の炉心露出（被ダメージ1.75倍）** および大技後のオーバーヒート隙を導入しました。
+- **変異体オーブの価格倍率を大幅アップ：** 通常の変異体オーブの価格倍率を **1.5倍 -> 2.5倍** に引き上げ、レイドボス「ビッグバン」のオーブは **4.0倍** に設定しました。
+- **スカルブラスターをほんの少しだけ弱体化：** 追加体力倍率を `3.85倍 -> 3.10倍`、ビーム威力を `65 -> 52`、ビーム太さを `0.48m -> 0.42m`、移動速度を `12.6 -> 11.0 m/s` に抑え、構え（`0.65/0.46秒 -> 0.76/0.56秒`）と3連射後の隙（`1.10秒 -> 1.55秒`）を少しだけ長くしました。
+- **変異体の向き・回転不具合を修正：** 安全な水平基準の回転ヘルパー（`World.SafeLook` / `World.FlatLook`）を導入し、浪人・座長・待ち伏せ虫・ネコババ・ラプチャー・フーリガン・繭織り・特異点・宿り口・念結界・デュラハン等の向きずれや不自然な傾きを修正しました。あわせて影縫い（ローブ）のソロ加速が1フレーム遅れていた問題も修正しています。
+- **影縫い（ローブ）人形検知や特異点（ボウタイ）死亡演出の初回ラグ・重さを解消：** 影縫いの出現時事前ウォームアップ・空間候補のキャッシュ短縮と、特異点・座長の死亡投影処理（リフレクション・シェーダー・音声）の出現時事前ロードを実装しました。さらに各種サウンド／カタログ検索で不要な全敵・全アイテムPrefabs走査を廃止しました。
+- **高レベル到達時のレベルロード遅延を解消：** シーン読み込みごとの重いボス／複雑シェーダー・砂漠ギミックの一括ウォームアップを撤廃し、シェーダーコンパイルをプロセス初回のみに限定、フェンリル氷の物理接触フックを氷存在時のみに遅延購読化し、シーン切り替え時に静的参照を解放するようにしました。
+
 # 2.1.0
 
 2.1.0 is the release that was being prepared as 2.0.9; with Ambush Bug every base enemy now has a mutant.
