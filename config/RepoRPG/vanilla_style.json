@@ -1,34 +1,34 @@
 {
   "version": 1,
-  "probedUtc": "2026-12-01T19:49:16.4744485Z",
+  "probedUtc": "2026-12-02T19:49:03.9308400Z",
   "accent": "#ff0020",
   "text": "#ffffff",
   "muted": "#606060",
-  "panel": "#ff00008f",
+  "panel": "#ff00088f",
   "shadow": "#00000060",
   "shadowOffset": 1,
   "font": "Teko-VariableFont_wght SDF 1",
-  "textsSeen": 41,
-  "imagesSeen": 27,
+  "textsSeen": 49,
+  "imagesSeen": 52,
   "fonts": [
-    "Teko-VariableFont_wght SDF 1 x41"
+    "Teko-VariableFont_wght SDF 1 x49"
   ],
   "textColors": [
-    "#ffffffff x9",
+    "#ffffffff x11",
     "#c7e7e7ff x8",
     "#ff0020ff x4",
-    "#ffff00ff x3",
+    "#ff8f00ff x3",
     "#606060ff x3",
-    "#58ff70ff x2",
+    "#ffff00ff x3",
     "#20ff00ff x2",
-    "#ff8f00ff x2",
-    "#ff0000ff x1",
-    "#ffef008f x1"
+    "#484848ff x2",
+    "#e730afff x2",
+    "#58ff70ff x2"
   ],
   "panelColors": [
+    "#ff00088f x1",
     "#ff00008f x1",
-    "#ff002080 x1",
-    "#ff00088f x1"
+    "#ff002080 x1"
   ],
   "sounds": [
     "MenuEffectHover",
