@@ -1,20 +1,20 @@
 # R.E.P.O. UI style (read from the game by RepoRPG)
 
-Probed 2026-12-02T20:07:59.6091467Z from 41 game texts and 27 images. Every RepoRPG screen uses these values.
+Probed 2026-12-04T20:14:39.5730443Z from 36 game texts and 43 images. Every RepoRPG screen uses these values.
 
 | Role | Value |
 |---|---|
 | Font (TextMeshPro) | Teko-VariableFont_wght SDF 1 |
 | Accent (highlight / selected) | #ff0020 |
-| Text | #ffffff |
+| Text | #c7e7e7 |
 | Secondary text | #606060 |
-| Panel | #ff00088f |
+| Panel | #ff002080 |
 | Text shadow | #00000060, offset 1px |
 
-Fonts seen: Teko-VariableFont_wght SDF 1 x41
+Fonts seen: Teko-VariableFont_wght SDF 1 x36
 
-Text colours seen: #ffffffff x9, #c7e7e7ff x8, #ff0020ff x4, #ffff00ff x3, #606060ff x3, #58ff70ff x2, #ff8f00ff x2, #20ff00ff x2, #ff0008ff x1, #ff0000ff x1
+Text colours seen: #c7e7e7ff x8, #ffffffff x7, #ff0020ff x4, #ffff00ff x3, #ff8f00ff x2, #20ff00ff x2, #58ff70ff x2, #ff0008ff x1, #00a728ff x1, #ff6000ff x1
 
-Panel colours seen: #ff00088f x1, #ff00008f x1, #ff002080 x1
+Panel colours seen: #ff002080 x1, #ff00088f x1, #ff00008f x1
 
 Menu sounds: MenuEffectHover; MenuEffectClick (Action, Confirm, Deny, Dud, Tick); MenuEffectPopUpOpen; MenuEffectPopUpClose; MenuEffectPageIntro; MenuEffectPageOutro; MenuEffectMove; MenuEffectMove; MenuEffectMove
