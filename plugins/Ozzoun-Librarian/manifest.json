@@ -1,6 +1,6 @@
 {
   "name": "Librarian",
-  "version_number": "1.0.3",
+  "version_number": "1.0.4",
   "website_url": "https://discord.gg/fNMz8DH83Z",
   "description": "Librarian (La Bibliothécaire): a librarian robot that hears only voice chat. Shhh... then she charges and gags you.",
   "dependencies": [

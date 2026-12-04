@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "probedUtc": "2026-12-02T19:49:03.9308400Z",
+  "probedUtc": "2026-12-02T20:07:59.6091467Z",
   "accent": "#ff0020",
   "text": "#ffffff",
   "muted": "#606060",
@@ -8,22 +8,22 @@
   "shadow": "#00000060",
   "shadowOffset": 1,
   "font": "Teko-VariableFont_wght SDF 1",
-  "textsSeen": 49,
-  "imagesSeen": 52,
+  "textsSeen": 41,
+  "imagesSeen": 27,
   "fonts": [
-    "Teko-VariableFont_wght SDF 1 x49"
+    "Teko-VariableFont_wght SDF 1 x41"
   ],
   "textColors": [
-    "#ffffffff x11",
+    "#ffffffff x9",
     "#c7e7e7ff x8",
     "#ff0020ff x4",
-    "#ff8f00ff x3",
-    "#606060ff x3",
     "#ffff00ff x3",
+    "#606060ff x3",
+    "#58ff70ff x2",
+    "#ff8f00ff x2",
     "#20ff00ff x2",
-    "#484848ff x2",
-    "#e730afff x2",
-    "#58ff70ff x2"
+    "#ff0008ff x1",
+    "#ff0000ff x1"
   ],
   "panelColors": [
     "#ff00088f x1",

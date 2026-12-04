@@ -1,3 +1,6 @@
+## 1.1.1
+- **Orb for void kills**: when this monster is killed in a pit, its enemy orb now appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit, out of reach.
+
 ## 1.1.0
 - **New look**: rebuilt from scratch. Elk skull with deep orbits, pinpoint glowing eyes, nasal cavity and fangs; huge gnarled antlers with many tines, torn velvet strips, bone charms, frost and icicles; grey skin shrink-wrapped over ribs, spine and shoulder blades; a shaggy fur ruff over a stitched hide cape, a tooth necklace with a small skull; long knuckled fingers going black with frostbite, black claws; furred thighs and shoulders; cloven hooves; a faceted ice block.
 - **Less relentless** (it felt too aggressive): bite 45 -> 30, every 3 s instead of 2.5 s. **After biting someone it has fed**: it walks away from them and leaves them alone for 10 s, its gaze no longer freezing them meanwhile (config `SpareTime`).

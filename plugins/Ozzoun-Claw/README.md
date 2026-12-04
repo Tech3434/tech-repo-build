@@ -1,6 +1,6 @@
 # Claw (La Pince)
 
-A new monster for R.E.P.O.: a fairground claw machine riding rails just under the ceiling, all neon and light bulbs, playing a little arcade tune while it moves. You hear it before you see it. It lays its rail on the ceiling wherever it goes, so its territory shows.
+A new monster for R.E.P.O.: a fairground claw machine riding rails just under the ceiling, all neon and light bulbs, playing a little arcade tune while it moves. You hear it before you see it. It lays its rail on the ceiling wherever it goes, so its route shows: a route it rides again reuses the same rail, and a stretch it hasn't ridden for 90 s retracts (at most 150 m of rail at once).
 
 > 💬 **Feedback, bugs, ideas?** Come tell us on Discord: [discord.gg/fNMz8DH83Z](https://discord.gg/fNMz8DH83Z)
 

@@ -5,6 +5,7 @@ A new monster for R.E.P.O.: two dozen sewer rats whose tails are knotted into on
 > 💬 **Feedback, bugs, ideas?** Come tell us on Discord: [discord.gg/fNMz8DH83Z](https://discord.gg/fNMz8DH83Z)
 
 ## The waves
+- Inside the walls it only creeps after players it hears within **20 m**; it goes to where it last heard someone and forgets them after **8 s**, otherwise it roams. Config `NoticeRange`, `ForgetTime`.
 - A wave starts only when a player is within **15 m** of the king, never within **20 m of the truck**, at most every **60 to 90 s** (first one at least 20 s after it appears).
 - **Warning**: **4 s** of squealing inside the walls.
 - The king bursts out of the nearest wall and a **wave of rats** runs about **25 m** at **4.5 m/s**, from the king towards the nearest player and beyond.
@@ -14,6 +15,7 @@ A new monster for R.E.P.O.: two dozen sewer rats whose tails are knotted into on
 ## Counterplay
 - The king stays **out of its wall during the wave and 6 s after it**: the only moment it can be hit.
 - While it is out, **one player can grab and carry it** with the beam (it is small). Held, it cannot get back into its wall; it wriggles free after **5 s** (longer when several players hold it).
+- **Slam it**: smash it into the floor, a wall or furniture at **4 m/s** or more while you hold it: **40 damage** (120 HP: 3 slams). Let go or thrown, it drops like a weight, doesn't bounce, and lies dazed **1.2 s** (a slam in that window counts too) before scurrying off to a wall from where it landed.
 - When its time out is over, or as soon as it is let go, it **scurries to the nearest wall and burrows into it** (into the floor if there is no wall around).
 - **120 HP**, tier 2. Killed, no more waves until it comes back like any monster.
 

@@ -10,6 +10,10 @@ A new monster for R.E.P.O.: a giant Russian nesting doll in lacquered metal, wit
 - The **small ones** go for **valuables first** (within 15 m): every bite breaks part of the item. They only hunt players when no loot is nearby.
 - Only the **last** doll of a family drops the orb.
 
+## Hiding
+- Like the vanilla monsters, a doll only goes for a player it perceives: clear line of sight within **20 m**, **10 m** if they crouch, **5 m** if they crawl, or within **2 m** unless they crawl. Nobody in sight: it roams.
+- Out of its sight for **4 s**, it goes to where it last saw you and gives up there, or after **6 s** more of searching. Config `[Hunt] SightRange`, `LoseSightTime`, `SearchTime`.
+
 | Size | Health | Speed | Damage |
 |---|---|---|---|
 | Large (1.6 m) | 300 | 1.5 m/s | 25 |
@@ -28,7 +32,7 @@ It runs on a spring, and the brass key in its back shows it.
 - **Break the little ones by hand**: the medium and small dolls are carried by **one player**, like a gnome. Grabbing one stuns it, and slamming it into the floor, a wall or furniture breaks it: **15 / 30 / 48** damage (light knock / slam / hard slam) on the medium (100 HP: 2 slams open it), **10 / 20 / 32** on the small (30 HP: 2 slams or 1 hard slam). No need to empty a weapon on them. The large doll still takes 2 players to lift.
 - **One big hit**: a lethal hit kills it before it can split. Heavy objects (**≥ 3 kg**) thrown at **≥ 5 m/s** deal **mass × speed × 4** damage: a cart thrown hard can one-shot the large doll.
 - **The 0.8 s window**: you can still finish it while it is opening.
-- **Pits**: a fall of more than **6 m** destroys it whole: no split and no orb.
+- **Pits**: a fall of more than **6 m** destroys it whole, without splitting. If it was the last doll of its family, its orb appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim).
 
 ## Spawning
 It is part of the game's normal monster draw: it takes the place of a vanilla monster, never adds one, and is as likely as a standard vanilla monster (config `PoolWeight`, 100; 0 = never). An optional extra copy on top of the level's monsters exists (`BonusChance`, off by default).

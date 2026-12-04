@@ -1,6 +1,6 @@
 {
   "name": "Matryoshka",
-  "version_number": "1.1.0",
+  "version_number": "1.1.1",
   "website_url": "https://discord.gg/fNMz8DH83Z",
   "description": "Matryoshka (La Matriochka): a giant lacquered wind-up nesting doll. Hurt it and it splits: 1 large, 2 medium, 4 small. Hold its key to stop it.",
   "dependencies": [

@@ -1,0 +1,8 @@
+- **1.0.3**
+    - Fixed being locked into the Distraction dance, flung off the map or left with a black screen when DistractionDanceWeapons is installed alongside: RepoDisco now uses its own network event codes, so the older mod no longer reacts to its dances. (You can still just uninstall DistractionDanceWeapons: RepoDisco replaces it.)
+- **1.0.2**
+    - Monsters whose dance is cut short (Disco Ball shuffle, ball switched off, leaving its range) stand up and move again right away instead of staying limp on the floor (the Trudge was the usual victim).
+- **1.0.1**
+    - The Disco Grenade and Disco Gun no longer clash with DistractionDanceWeapons when both mods are installed. Disco items bought in 1.0.0 saves won't carry over.
+- **1.0.0**
+    - First release.

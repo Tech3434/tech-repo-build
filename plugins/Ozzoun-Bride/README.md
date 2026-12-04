@@ -13,17 +13,18 @@ A new monster for R.E.P.O.: a corpse bride who never found her groom. Grey-blue 
 - **Bouquet thrown on another monster**: she **marries it**, both vanish **2 min**. Once per level.
 
 ## The pursuit
-- She drifts after the chosen one at **1.6 m/s** and **always knows where they are**. She goes through doors, not walls.
+- She drifts after the chosen one at **1.6 m/s**. She goes through doors, not walls.
+- **Hiding works**, like with the vanilla monsters: she only follows the chosen one while she perceives them, with a clear line of sight within **25 m**, **12 m** if they crouch, **6 m** if they crawl, or within **2 m** unless they crawl. Out of her sight for **4 s**, she goes to where she last saw them and gives up there, or after **6 s** more of searching: she sobs and vanishes **60 s**. Config `SightRange`, `LoseSightTime`, `SearchTime`.
 - Within **12 m** and in sight: she **wails 2 s**, then **rushes at 3.5 m/s for 4 s** (15 s between two wails).
 - After **120 s** of pursuit she gives up and vanishes **60 s**.
 
 ## The chapel
-- **Her touch does 50** and takes the chosen one to **her chapel**: a far room she furnishes for herself (carpet aisle with petals, pews, altar with candelabras under a dead-flower arch with cobwebs, four floor candles with real lights, a spectral organ). She clears the room first: its plain furniture (tables, chairs, shelves and what stands on them) disappears for every player, and loot standing there is set down beside the chapel. Doors, cabinets, lights on the walls, traps and the room's structure stay.
-- The victim is **held at the altar 20 s**, bound by ghost ribbons, while **the organ plays** (follow the music).
-- A teammate coming within **2 m** frees them. Afterwards she vanishes **90 s**.
+- **Her touch does 10** and takes the chosen one **with her** to **her chapel**: a far room she furnishes for herself (carpet aisle with petals, pews, altar with candelabras under a dead-flower arch with cobwebs, four floor candles with real lights, a spectral organ). She clears the room first: its plain furniture (tables, chairs, shelves and what stands on them) disappears for every player, and loot standing there is set down beside the chapel. Doors, cabinets, lights on the walls, traps and the room's structure stay. She never picks a room with a hole in the floor where the ceremony takes place (from 1.5 m left to 1.7 m right of the aisle, over its whole length): the floor is checked every 0.5 m.
+- **The ceremony**: you appear with her at the bottom of the aisle, bound by ghost ribbons, a ribbon running from her hand to your wrists, while **the organ plays** (follow the music). She walks you up the aisle at **0.8 m/s** (slower on a short aisle: the walk lasts at least **6 s**), turns to you at the altar and **lifts her veil** (**2.5 s**), then **kisses you** (**2.5 s**): **40 damage** drained over the kiss, **never deadly** (it stops at 1 HP).
+- A teammate coming within **2 m** of you, or a **heavy hit** on her, stops the ceremony at any moment. Afterwards she vanishes **90 s**.
 
 ## Combat
-- **Heavy hits** (an object of 2 kg or more at 4 m/s or more) **stun her 5 s**. She cannot be grabbed.
+- **Heavy hits** (an object of 2 kg or more at 4 m/s or more) **stun her 5 s**; during the ceremony, one frees her victim. She cannot be grabbed.
 - **200 HP**, tier 2.
 
 ## Spawning

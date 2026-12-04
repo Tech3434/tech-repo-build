@@ -1,3 +1,11 @@
+## 1.1.2
+- Inside the walls it only follows players it hears (within 20 m, config `NoticeRange`), goes to where it last heard someone and forgets them after 8 s (`ForgetTime`); otherwise it roams. Before, it crept after the nearest player within 60 m wherever they were.
+- **Orb for void kills**: when this monster is killed in a pit, its enemy orb now appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit, out of reach.
+
+## 1.1.1
+- Slam it: held with the beam, smashing it into the floor, a wall or furniture at 4 m/s or more deals 40 damage (120 HP: 3 slams). Config `SlamDamage`, `SlamSpeed`.
+- Fixed: let go or thrown, it bounced off the floor and floated away (it has no gravity, it lives in the walls). Now it drops like a weight, doesn't bounce, lies dazed 1.2 s and only then scurries off to a wall from where it landed.
+
 ## 1.1.0
 - **New look**: rebuilt from scratch. 24 proper rats (one smooth body with haunches, a narrow neck and cheeks, dark back and pale belly fur, pink nose, cupped ears, red beady eyes, yellow incisors, pink paws and long feet, long ringed scaly tails, whiskers; some bare their teeth) whose tails really knot together around a filthy matted core, with a bottle cap, a bone and straw caught in it. The biggest one sits on top and wears a tiny tarnished crown set with red stones.
 - The rats of the waves use the new rat too, kept light (under 1,000 triangles each) so a wave of 70 stays cheap to draw.

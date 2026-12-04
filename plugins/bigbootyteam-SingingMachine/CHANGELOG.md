@@ -1,0 +1,33 @@
+- **1.0.0**
+    - It no longer slides about while it's eating: it holds its place, and what's inside can't shove it.
+    - After a meal it stays until no one has looked at it for 60 s in a row (LeavesAfterMealUnseen), instead of leaving the moment you turn away.
+    - A monster inside it no longer fights its physics: it's out of the machine's collisions while it's ground.
+    - No more singing after a meal. When its charm takes you with someone else close by (FetchRange, 12 m), you quietly go and carry them to it; alone, you walk in yourself. Charmed, there's no sound, only the yellow.
+    - Its song fades out over its whole reach: just audible at the far edge of its charm.
+    - While it eats, anyone else it has charmed (players and monsters) waits a few metres off for their turn, still charmed.
+    - Its song is 70% quieter.
+    - It opens whenever it has anyone charmed (a player or a monster), and shuts when it has no one. While it's open, it eats anything that touches it.
+    - Charmed, your screen's edges stay yellow all the way to it.
+    - Its grinding is its song (Lob Corp's own Singing Machine loop), not a separate bone-grinding sound; the warning plays it faintly.
+    - Monsters are charmed in half the time players are (3 s by default).
+    - A monster is only eaten once its body is really at the trough (it could be eaten from across the room), and it's held inside while it's ground.
+    - A charmed monster's own eyes turn yellow (found on its model, each covered and sized to it). A monster with no eyes to find glows a faint yellow instead, with a soft halo like One Sin's.
+    - Charmed monsters walk to it on their own legs instead of being stunned and dragged (they kept falling over). Ones that float are still drawn in.
+    - The warning (its song, faint, and yellow at your screen's edges) plays only while its charm is taking hold of you: not on cooldown, not once charmed. Fixed: it could be left grinding (and singing) for ever with nothing inside; every meal now always ends, and anything that goes wrong in one is logged.
+    - 800 health (was 4000; MaxHealth).
+    - It moves on: after a meal and its song, or when it has charmed no one for 2 minutes (LeavesAfterIdle), it despawns once no one can see it, and turns up elsewhere later.
+    - No more instant charm (touching it no longer takes you). Anyone, player or monster, is taken the longer they stay in its reach (6 s, CharmSeconds); time away takes it back off, at half the speed.
+    - Once free, it can't take you again for a minute (CharmCooldown), and you get no warning meanwhile.
+    - The one it eats is stunned and put down inside it, under the lid (not on top).
+    - Grinding hurts over time (15 a second, GrindDamagePerSecond) instead of killing at once; whoever is still alive when it ends, dies.
+    - The break-free minigame has its own on-screen row of arrow icons, there from the moment you're charmed.
+    - Its charm reaches half a room past its own room.
+    - The charmed walk to it slowly (1.2 m/s, CharmedWalkSpeed), giving them time to break free.
+    - Fixed: the machine never opened, and ate from the wrong spot (its lid and model were lost when it spawned).
+    - Breaking free is now a run of directions to press in order with the movement keys; a wrong one starts a new run.
+    - You no longer see your own yellow eyes (others still do).
+    - Its reach is its whole room (and at least 8 m round it), for charming players and pulling in monsters.
+    - A charmed carrier stuns the one they pick up (knocked down, as an enemy's hit does), carries them out of the way of walls, and throws them in from a few metres off.
+    - Hurting a charmed player, or knocking them over, knocks the music out of their head.
+- **0.1.0**
+    - Test build: the Singing Machine, an enemy. A long grey grinder that never moves. Linger near it or touch it and you walk into it; monsters that wander near are pulled in. After a meal it sings, and someone who hears it goes to fetch someone else for it. The charmed get its yellow eyes; mash [interact] to break free.

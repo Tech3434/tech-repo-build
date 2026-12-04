@@ -1,3 +1,6 @@
+## 1.0.4
+- **Orb for void kills**: when this monster is killed in a pit, its enemy orb now appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit, out of reach.
+
 ## 1.0.3
 - The page now links to our Discord for feedback, bug reports and ideas. No gameplay change.
 

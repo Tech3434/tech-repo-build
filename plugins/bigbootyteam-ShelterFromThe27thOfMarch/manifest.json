@@ -1,0 +1,10 @@
+{
+    "name": "ShelterFromThe27thOfMarch",
+    "version_number": "1.0.1",
+    "website_url": "",
+    "description": "Adds T-09-82, the Shelter from the 27th of March from Lobotomy Corporation: a bunker door where no door should be. Nothing inside can hurt you.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305",
+        "Zehs-REPOLib-4.5.1"
+    ]
+}

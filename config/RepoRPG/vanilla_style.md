@@ -1,6 +1,6 @@
 # R.E.P.O. UI style (read from the game by RepoRPG)
 
-Probed 2026-12-02T19:49:03.9308400Z from 49 game texts and 52 images. Every RepoRPG screen uses these values.
+Probed 2026-12-02T20:07:59.6091467Z from 41 game texts and 27 images. Every RepoRPG screen uses these values.
 
 | Role | Value |
 |---|---|
@@ -11,9 +11,9 @@ Probed 2026-12-02T19:49:03.9308400Z from 49 game texts and 52 images. Every Repo
 | Panel | #ff00088f |
 | Text shadow | #00000060, offset 1px |
 
-Fonts seen: Teko-VariableFont_wght SDF 1 x49
+Fonts seen: Teko-VariableFont_wght SDF 1 x41
 
-Text colours seen: #ffffffff x11, #c7e7e7ff x8, #ff0020ff x4, #ff8f00ff x3, #606060ff x3, #ffff00ff x3, #20ff00ff x2, #484848ff x2, #e730afff x2, #58ff70ff x2
+Text colours seen: #ffffffff x9, #c7e7e7ff x8, #ff0020ff x4, #ffff00ff x3, #606060ff x3, #58ff70ff x2, #ff8f00ff x2, #20ff00ff x2, #ff0008ff x1, #ff0000ff x1
 
 Panel colours seen: #ff00088f x1, #ff00008f x1, #ff002080 x1
 

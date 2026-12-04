@@ -11,13 +11,15 @@ A new monster for R.E.P.O.: a life-size antique tailor's mannequin (1.9 m) in ag
 - It opens doors only while unseen (it pushes them as it walks).
 
 ## Hunting
-- It hunts the same player for **40 s**, then loses interest for **30 s** (wanders around).
+- It only picks a prey it perceives: clear line of sight from its head within **30 m**, **15 m** if they crouch, **7.5 m** if they crawl, or within **2 m** unless they crawl. Nobody in sight: it wanders.
+- **Hiding works**, like with the vanilla monsters: out of its sight for **5 s**, it goes to where it last saw you and loses interest there, or after **8 s** more of searching. Config `SightRange`, `LoseSightTime`, `SearchTime`.
+- It hunts the same player for **40 s** at most, then loses interest for **30 s** (wanders around).
 - **Blow**: 70 damage, knocks the player down for 2.5 s. Looking at it during its 0.28 s swing cancels the blow.
 - After a successful hit it also loses interest (config `BoredAfterHit`).
 
 ## Counterplay
-- Frozen, **one player** can **grab and carry it** with the beam (no tug-of-war needed). It shakes free after **10 s** (longer when several players hold it).
-- **3 heavy hits** (an object of 2 kg or more hitting it at 4 m/s or more) take it apart: left arm, right arm, then the head (death).
+- Frozen, **one player** can **grab and carry it** with the beam (no tug-of-war needed). It goes limp in your beam, like a gnome: it tips, swings and can be thrown. It shakes free after **10 s** (longer when several players hold it); dropped, it lies there **2 s** before getting back up.
+- **3 heavy hits** take it apart: left arm, right arm, then the head (death). A heavy hit is an object of 2 kg or more hitting it at 4 m/s or more, **or the Mannequin itself slammed into a wall, the floor or furniture at 6 m/s or more** while you hold it (or within 1 s of throwing it).
 - **250 HP**, tier 3.
 
 ## Spawning

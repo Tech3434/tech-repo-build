@@ -1,3 +1,11 @@
+## 1.1.2
+- It lets go of hidden players, like the vanilla monsters: it only picks and keeps a prey it perceives (line of sight from its head up to 30 m, 15 m when they crouch, 7.5 m when they crawl, or within 2 m when they are not crawling). Out of its sight for 5 s, it goes to where it last saw them and loses interest there (BoredTime), or after 8 more seconds of searching. Nobody in sight: it wanders. Before, it went for the nearest player within 60 m wherever they were. Config `SightRange`, `LoseSightTime`, `SearchTime`.
+- **Orb for void kills**: when this monster is killed in a pit, its enemy orb now appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit, out of reach.
+
+## 1.1.1
+- It can really be carried now: grabbing it makes it go limp, like a gnome (it used to stay anchored upright). It tips, swings and can be thrown; dropped, it lies there 2 s before getting back up (a stuck one stands back up on its own after 2.5 s).
+- Slam it: held (or thrown less than 1 s ago), smashing it into a wall, the floor or furniture at 6 m/s or more counts as a heavy hit and breaks a limb; 3 = dead. Config `SlamSpeed` (0 = off).
+
 ## 1.1.0
 - **New look**: rebuilt from scratch. Aged carved beech with real wood grain instead of a plain varnish; anatomical blocks (briefs-shaped pelvis, abdomen, chest with pectorals, collarbones and shoulder blades); lathe-turned limbs with rings; darker walnut ball joints held by brass hinge pins; fully articulated hands (three-segment fingers and a thumb); carved feet with toes; an egg head carved with the faint hint of a face (brow, hollow eyes, nose, chin) and a long crack. Tailor's work in progress on it: a torn muslin toile pinned to the chest, chalk marks, a measuring tape round the neck, glass-headed pins, a price tag on the wrist, an inventory number stamped on the back and a brass stand socket.
 - **One player can carry it**: frozen, a single player now grabs and carries it with the beam (before, it took two players pulling until it let go). It shakes free after 10 s, longer when several players hold it (config `HoldTime`).

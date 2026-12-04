@@ -1,0 +1,17 @@
+- **0.1.1**
+    - The static film round a room reaches all the way down to the floor (it stopped a little above it).
+    - 500 health (was 3000; MaxHealth).
+    - It stays the whole level; killed, it doesn't come back.
+    - It no longer shakes you off after about 3 s of holding it, in the middle of calming it.
+    - The static over your screen is back to full strength (it had been drawn with the particles' small blots).
+    - A bright, dense core of static, and a stronger glow, so it can be seen across a room.
+    - Awake, it swells to nearly twice its size, with a brighter, wider glow (its particles keep their own sizes, scaled; a bug made them huge squares).
+    - Its static hurts every 5 s (was 3 s; HurtEverySeconds).
+    - Its static comes in ragged blots, not squares, and its glitch pixels show their colours.
+    - Fixed: awake, its particles didn't change (its model was lost when it spawned).
+    - Its particles no longer pile up into a white blob: they blend normally, the static is chunky enough to see, and there are fewer of them.
+    - Every room its static has reached is wrapped in a thin, flickering film of Lob Corp's own room static, just inside its walls and ceiling: seen through any opening from outside, hidden by the walls; none between two reached rooms.
+    - It wakes when half the level's extraction points are done (with one, 30 s into the level; with two, after the first). Calmed after that, it wakes again in a few minutes. Hurting it still wakes it.
+    - Its static starts in the room it is actually in (it could pick a neighbour first).
+- **0.1.0**
+    - Test build: 1.76 MHz, an enemy. A floating ball of static and glitching pixels that never moves. After a while (or when hurt) it wakes and its static spreads room by room, nearest first; in a room full of static you're slowly hurt. Hold onto it for a few seconds to quiet it.

@@ -1,0 +1,6 @@
+- **1.0.1**
+    - New mod description.
+    - Monsters that come back while someone's in the shelter come back all over the level, not round its entrance.
+    - Blood no longer hangs off edges into the air; the lockers' doors face the room; the furniture keeps off the crates.
+- **1.0.0**
+    - Shelter from the 27th of March, moved out of Lob Corp Items (0.9.0) into its own mod. Its settings start over in their own config file.

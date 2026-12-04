@@ -1,6 +1,6 @@
 {
   "name": "VillageOfFoolsCostumes",
-  "version_number": "0.3.5",
+  "version_number": "0.3.14",
   "website_url": "",
   "description": "Five modular Fool's Village outfits for the Semibot: Peasant, Fool, Sailor, Bear and Bee.",
   "dependencies": [

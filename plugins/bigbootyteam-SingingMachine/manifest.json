@@ -1,0 +1,10 @@
+{
+    "name": "SingingMachine",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "Adds O-05-30, the Singing Machine from Lobotomy Corporation, as an enemy. Don't get too close to it.",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305",
+        "Zehs-REPOLib-4.0.1"
+    ]
+}

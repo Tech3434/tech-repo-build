@@ -1,3 +1,6 @@
+## 1.1.1
+- **Orb for void kills**: when this monster is killed in a pit, its enemy orb now appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit, out of reach.
+
 ## 1.1.0
 - **New look**: rebuilt from scratch. Overlapping carapace plates with worn rims, keels, rolled edges and a row of dorsal spines over ribbed flesh and a pale ribbed belly; glowing sensory pits on its eyeless wedge-shaped head and along its flanks (they all flare when it listens); a slit mouth full of needle teeth, serrated sickle mandibles, two whip feelers; insect legs with spiny femurs, knee and ankle joints, mantis sickles on the front pair, three claws; a ringed tail ending in a barbed stinger.
 - **Less punishing** (it felt too aggressive): bite 60 -> 40, pin 3 -> 2.5 s. **After pinning someone it has fed**: it ignores that player for 12 s and patrols away from them (config `SpareTime`).

@@ -1,3 +1,9 @@
+## 1.0.5
+- **Orb for void kills**: when this monster is killed in a pit, its enemy orb now appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit, out of reach.
+
+## 1.0.4
+- No more stacks of rails on the ceiling: riding the same route again (within 1 m sideways) reuses the rail instead of laying a new one beside it, a stretch it hasn't ridden for 90 s retracts, and at most 150 segments show at once. Config `RailLifetime` (0 = rails stay all game) and `RailMaxSegments`.
+
 ## 1.0.3
 - It now really hurts: before, damage only came from a drop of 2 m or more, which normal ceilings almost never allow, so it mostly just carried players to its prize chute. The claw closing on a player now hurts once (10 damage, config `PinchDamage`), and a player delivered into the "PRIX" hatch is slammed into it (20 damage on landing, `ChuteSlamDamage`, or the drop damage if higher): 30 for a full catch under a normal ceiling.
 
