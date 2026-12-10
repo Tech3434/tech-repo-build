@@ -1,3 +1,13 @@
+- **1.0.5**
+    - No longer gets stuck on stairs: she's lifted to her path's height as she walks instead of having to bump up every step, and she's put back on her path sooner if something still catches her.
+    - She faces whoever she's chasing instead of the way her path turns, and other players now see her turn to face where she's walking (she used to stay facing one way on their screens).
+    - She leaves when her time is up, like other monsters. A chase used to keep topping up her time, being seen on her way out pulled her back, and when nobody was near she teleported back to the players, so she never left. Now she finishes the chase she's in (20 s at most) and goes, and she doesn't teleport once her time is nearly up.
+    - Red light, green light only counts players she can see when the shh plays. Anyone in range used to be in the round, even behind a wall.
+    - Her theme keeps playing while she checks a noise, is stunned or walks off; only the blackout silences it. It picks up where it stopped instead of starting over.
+- **1.0.4**
+    - Spawns about as often as a vanilla enemy now. The default Rarity was 80, which the game's pick (everyone in the tier rolls up to their rarity, highest roll wins) turned into almost never; it's 100 now, and a saved 80 is raised to 100 once.
+    - Players that monsters can't notice (SCPItems' SCP-268 cap, or any mod that uses the game's own "no vision" list) are left alone: she doesn't chase, hit or catch them in the dark.
+    - Fixed the dark purple patches on her hair and bun.
 - **1.0.3**
     - Removed the model-preview key (F4) that shipped in 1.0.2.
 - **1.0.2**

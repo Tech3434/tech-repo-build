@@ -1,9 +1,35 @@
+# 2.1.3
+
+- **New mutant — Eye-Stalker (Peeper, ID 49):** Added a second natural Peeper mutant inspired by **FaltineLord**, expanding the roster alongside Hercules from 32 to **34** mutants (`3×12` **Settings -> MUTANTS** grid).
+  - **Silent stalking & posture-aware vision:** Replaces vanilla Peeper gaze lock and stare/twitch audio loops with silent ceiling observation (`18.0 m` standing / `11.5 m` crouched / `7.5 m` crawling). The **Stalk** meter builds at `8.5%/s` for 1 visible player and accelerates by `+7.0%/s` per additional visible player (up to `36.0%/s`), decays slowly (`-3.5%/s`) after losing sight for `4.0 s`, hides its aura below `60%` Stalk, and gives subtle violet vignette/whisper cues at `>= 65%`. Heavy hits offer counterplay (`>= 20` dmg sheds `-35%` Stalk; `>= 40` cumulative dmg forces relocation).
+  - **Sealed extraction ambush:** At `100%` Stalk, Eye-Stalker sounds a brief alert and teleports to a random Extraction Room ceiling (preferring incomplete/empty rooms near the extraction tube), snapping its custom 3D **6-petal obsidian shutter** shut until a player enters or attacks it. It then telegraphs with a floor sigil and vertical tether (`0.75 s`) before unleashing **3** cover-respecting expanding psychic energy waves (`8.5 m` radius, `14.5 m/s`, `1.85 s` interval) that deal `12` damage, tumble players (`1.15 s`), and knock back players, carts, and valuables (interrupted cleanly by stuns) before warping away and resetting Stalk.
+  - **Final Extraction climax:** Protected from StartRoom despawn sweeps once all extraction points finish (`allExtractionPointsCompleted`); Stalk auto-fills (`38.0%/s`), Eye-Stalker teleports above the Truck room (or nearest foyer ceiling in open-sky StartRooms), and triggers an intensified **4-wave** crimson-violet ambush.
+  - **Custom 3D model, orb & sync:** Sculpted 3-part 3D rig (`SocketRing`, 6 hinged `IrisPetal` shutters, 4 orbiting `FocusLens` prisms), custom 10-piece orb motif, EN/JA localization (`Eye-Stalker` / `アイストーカー`), and full multiplayer RPC sync.
+- **New mutant — Hercules (Rugrat, ID 50):** Added a second natural Rugrat mutant inspired by **FaltineLord** (`1.35×` base HP).
+  - **Monster-hurling ambush:** Ignores valuables and scans within `15.0 m` for throwable monsters (excluding Peeper, Oogly, Shadow Child, Big Bang, shielded Mindward, hidden Ambush Bug, and Robe echoes), hoists the target overhead with a golden trajectory arc windup, and hurls it ballistically at players (`16` damage + `1.15 s` tumble on hit). Thrown monsters take zero throw/impact damage (except DeathPits), skip mid-air stun, wake up ready to act immediately upon landing, and drop gently to a safe floor spot if Hercules is stunned mid-carry.
+  - **Tracking Leap Slam fallback:** When no throwable monster is nearby (`2.2–13.5 m`), deploys a bronze-gold double target floor ring and launches a mid-air tracking leap that crashes down with a `2.85 m` cover-respecting shockwave (`22` damage, `0.95 s` tumble, and prop knockback).
+  - **Custom 3D armor, orb & sync:** Sculpted 4-part bronze-gold armor rig (`LaurelCrown`, `TitanPauldron`, `PowerGauntlet`, `HeroBelt`), custom 9-piece orb motif, EN/JA localization (`Hercules` / `ヘラクレス`), and full multiplayer RPC sync.
+- **Dual-mutant config isolation fix:** Fixed natural selection fallback mapping for **Gravekeeper** (`Headgrab` slot 2), **Eye-Stalker** (`Peeper` slot 2), and **Hercules** (`Rugrat` slot 2) so disabling only the first mutant of a shared base enemy cleanly rolls the enabled second mutant.
+
 # 2.1.2
 
 - **Orb price multiplier adjustment:** Kept standard mutant orbs at **1.5×** original value (unchanged from 2.1.0) and set **Big Bang**'s raid boss orb multiplier to **2.5×** (replacing 2.1.1's `2.5×` / `4.0×` values).
 - Restored the Thunderstore `manifest.json` summary line linking users to the mutant idea submission form (`Send ideas via the README form! 日本語対応・変異体案も募集中！`).
 
 ## 日本語
+
+# 2.1.3
+
+- **新変異体「アイストーカー（Eye-Stalker / のぞき魔・ID 49）」を追加：** **FaltineLord** さんの投稿案をベースに、のぞき魔（Peeper）の第2自然出現変異体を追加し、ヘラクレスとあわせて収録変異体を全32種から **全34種** へ拡張しました（**設定 -> 変異体設定（MUTANTS）** は `3×12` グリッドに対応）。
+  - **サイレント監視＆姿勢別視界：** 通常の Peeper の強制視線ロックや注視・けいれんループ音を無効化し、天井から静かに監視します（視認距離：立ち `18.0 m` / しゃがみ `11.5 m` / 伏せ `7.5 m`）。見ているプレイヤー人数に応じて **Stalk** ゲージが加速蓄積し（1人 `8.5%/s`・追加1人ごとに `+7.0%/s`・上限 `36.0%/s`、視界外 `4.0秒` 後 `-3.5%/s` 減衰）、`60%` 未満はオーラを隠してステルス化、`65%` 以上で紫の監視ビネットと囁きキューを出します。大ダメージによる対抗策（`20` ダメ以上で `-35%`、`40` 累積ダメで強制的につけ回し先を変更）も備えています。
+  - **封印待機＆抽出部屋での奇襲：** **Stalk** が `100%` に達すると短い警報音とともにランダムな抽出部屋（未完了・無人・抽出チューブ付近を優先）の天井へ転移し、専用3Dの **6枚黒曜石シャッター** を閉じてプレイヤーの侵入（または攻撃）まで待機します。発動時は地面の魔法陣と垂直テザー（`0.75秒`）の予告後、遮蔽物で防げる拡張サイキック波動（半径 `8.5 m`・速度 `14.5 m/s`・`1.85秒` 間隔）を **3連発** 放ち、`12` ダメージ＋`1.15秒` 転倒とプレイヤー・カート・貴重品への放射状ノックバックを与えてからゲージをリセットし別場所へ転移します（スタンで即中断）。
+  - **最終抽出フェーズ（トラック部屋）追撃：** すべての抽出完了後（`allExtractionPointsCompleted`）はバニラ `EnemyDirector` のスタート部屋デスポーン対象から保護され、視線不要で Stalk を高速自動充填（`38.0%/s`）、トラック部屋（屋外スタート部屋では最寄りの屋内フォワイエ天井）へ転移して真紅紫色の強化 **4連波動** を仕掛けます。
+  - **専用3Dモデル・オーブ・マルチ同期：** 造形済み3パーツ立体リグ（`SocketRing`・可動式6枚 `IrisPetal` シャッター・公転する4基の `FocusLens` プリズム）、専用10パーツオーブ造形、日英ローカライズ（`Eye-Stalker` / `アイストーカー`）、全クライアント RPC 同期を実装しました。
+- **新変異体「ヘラクレス（Hercules / 赤ん坊・ID 50）」を追加：** **FaltineLord** さんの投稿案をベースに、赤ん坊（Rugrat）の第2自然出現変異体を追加しました（体力 `1.35倍`）。
+  - **他モンスター抱え上げ＆放物線投擲：** 貴重品を拾わず周囲（`15.0 m` 以内）の投げられる他モンスターを探して頭上へ担ぎ上げ（のぞき魔・ウーグリー・シャドウチャイルド・ビッグバン・バリア中念結界・隠密状態待ち伏せ虫・影縫い分身などは除外）、黄金色の放物線予告からプレイヤーへ放り投げます（命中 `16` ダメージ＋`1.15秒` 転倒）。投げられた敵は奈落（DeathPit）以外の投擲・衝突ダメージを受けず、空中スタンも無効化され、着地した瞬間にそのまま戦闘を再開します（運搬中にヘラクレスがスタンすると足元へ安全に落下）。
+  - **追尾リープスラム：** 周囲に投げられる他モンスターがいない場合（`2.2〜13.5 m`）はブロンズゴールドの二重ターゲットリングを展開して跳躍し、空中追尾しながら着地時に壁・遮蔽物を考慮した衝撃波（半径 `2.85 m`・`22` ダメージ＋`0.95秒` 転倒＋周囲の物も吹き飛ばし）を放ちます。
+  - **専用3D防具・オーブ・マルチ同期：** 造形済み4パーツの青銅黄金アーマーリグ（`LaurelCrown`・`TitanPauldron`・`PowerGauntlet`・`HeroBelt`）、専用9パーツオーブ造形、日英ローカライズ（`Hercules` / `ヘラクレス`）、全クライアント RPC 同期を実装しました。
+- **第2変異体の設定分離修正：** **墓守（Gravekeeper）**（Headgrab 第2枠）・**アイストーカー（Eye-Stalker）**（Peeper 第2枠）・**ヘラクレス（Hercules）**（Rugrat 第2枠）について、第1変異体側（ネクロマンサー／デスゲイズ／レールガン）だけを無効にした場合に有効な第2変異体へ正しく抽選フォールバックするよう修正しました。
 
 # 2.1.2
 

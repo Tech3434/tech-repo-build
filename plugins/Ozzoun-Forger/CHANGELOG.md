@@ -1,3 +1,7 @@
+## 1.1.2
+- **Spawns among the loot, as far as the game's own monsters**: at least 18 m from the closest player (30 m the first time, while everyone is still at the truck), else a level point by the game's rule (first-spawn point, then 18 to 35 m). Before, 15 m.
+- **Void kills like vanilla**: its orb is no longer moved to the edge of the pit. It appears where the monster died and the pit launches it back out, like the orbs of the game's own monsters.
+
 ## 1.1.1
 - It gives up on hidden players: out of its sight for 3 s during a hunt (config `LoseSightTime`), it closes up and pretends to be loot again. Before, it hopped after its target for the whole hunt even when it could not see them.
 - **Orb for void kills**: when this monster is killed in a pit, its enemy orb now appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit, out of reach.

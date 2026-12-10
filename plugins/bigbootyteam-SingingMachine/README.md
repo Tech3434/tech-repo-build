@@ -1,11 +1,28 @@
 # Singing Machine
 
-O-05-30, the Singing Machine from Lobotomy Corporation, as a REPO enemy.
+Adds **O-05-30, the Singing Machine** from Lobotomy Corporation as an enemy. It looks like an ordinary industrial grinder, switched off. It isn't.
 
-It looks like an ordinary industrial grinder, switched off. It isn't. The music it makes is said to be terribly beautiful, and those who hear it are never quite the same.
+## How it works
 
-Stay away from it, and listen for the song.
+- **Once it has you, you walk to it yourself.**
+- **Fight it.** Arrows appear on your screen: press them in order with your movement keys to break free. Get one wrong and you start over.
+- **It may send you for a friend.**
+- **Monsters hear it too.** Lead one close and let it sing.
 
-Settings (range, timings, how hard its charm is to shake off, spawning) are in the config.
+## Multiplayer
+
+Everyone in the lobby needs Singing Machine.
+
+## Config
+
+`BepInEx/config/bigbootyteam.singingmachine.cfg`:
+
+| Section | Settings |
+|---|---|
+| Singing Machine | Health, charm range and time, cooldown, how far its charm reaches, how many arrows break free, walk speed, grinding damage and time, when it moves on, volume |
+| Spawning | Difficulty tier, rarity |
+| Testing | `AlwaysSpawn`: a Singing Machine in every level |
+
+## Credits
 
 Free. The Singing Machine, its art and its sounds are Project Moon's, from Lobotomy Corporation and Library of Ruina; this is a fan mod.

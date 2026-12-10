@@ -8,6 +8,6 @@ Formerly part of Lob Corp Items.
 
 ## Credits
 
-- Lobotomy Corporation and its abnormalities, sounds and designs belong to **Project Moon**. This is an unofficial fan mod, free and not for sale, made under Project Moon's fan content guidelines.
+- Lobotomy Corporation and its abnormalities, sounds and designs belong to **Project Moon**. This is an unofficial fan mod, free and not for sale.
 - The shelter's room, logo, blood and sounds come from Lobotomy Corporation's own art and sound.
 - Made by bigbootyteam.

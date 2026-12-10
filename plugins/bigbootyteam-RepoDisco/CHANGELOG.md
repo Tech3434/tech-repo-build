@@ -1,3 +1,8 @@
+- **1.0.5**
+    - Players no longer come apart in bouncy dances (Fresh): the whole semibot now bounces, sways and turns as one, so the body stays on its legs.
+    - Typing in the dance picker no longer opens the chat box (the chat key is blocked, like every other game key, while the picker is up).
+- **1.0.4**
+    - Elbows now go where the hand is going: moves that cross the chest or hold the hands in front (the Macarena's shoulder touch, folded arms, clapping, the Floss) no longer solve the arm through the body.
 - **1.0.3**
     - Fixed being locked into the Distraction dance, flung off the map or left with a black screen when DistractionDanceWeapons is installed alongside: RepoDisco now uses its own network event codes, so the older mod no longer reacts to its dances. (You can still just uninstall DistractionDanceWeapons: RepoDisco replaces it.)
 - **1.0.2**

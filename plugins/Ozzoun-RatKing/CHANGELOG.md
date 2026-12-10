@@ -1,3 +1,8 @@
+## 1.1.3
+- **Bare-handed kill**: slamming it while held (or right after a throw) now also uses the game's own impact detection, the one that breaks a vase you bash. A heavy hit deals SlamDamage (40), a medium hit half (20), 120 HP: 3 heavy slams. Before, only a hit at 4 m/s or more counted, too fast for most slams with the beam.
+- **Spawns as far as the game's own monsters**: the first time at the level's first-spawn point, then at a level point at least 18 m from the closest living player and within 35 m of someone (the game's rule). Before, it could appear 15 m from a player, or even closer once the level got crowded.
+- **Void kills like vanilla**: its orb is no longer moved to the edge of the pit. It appears where the monster died and the pit launches it back out, like the orbs of the game's own monsters.
+
 ## 1.1.2
 - Inside the walls it only follows players it hears (within 20 m, config `NoticeRange`), goes to where it last heard someone and forgets them after 8 s (`ForgetTime`); otherwise it roams. Before, it crept after the nearest player within 60 m wherever they were.
 - **Orb for void kills**: when this monster is killed in a pit, its enemy orb now appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit, out of reach.

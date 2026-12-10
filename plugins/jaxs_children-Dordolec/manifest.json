@@ -1,0 +1,10 @@
+{
+  "name": "Dordolec",
+  "version_number": "1.0.2",
+  "website_url": "",
+  "description": "Adds Dordolec, a tier 3 evil-eye doll. When his nazar eye sees you, he steals your sight: you watch your own robot through his eye in a grey fog, slowed, while he limps toward you. Break his line of sight to get your eyes back. Speaks Albanian.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305",
+    "Zehs-REPOLib-4.5.1"
+  ]
+}

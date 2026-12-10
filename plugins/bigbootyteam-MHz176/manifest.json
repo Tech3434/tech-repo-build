@@ -1,6 +1,6 @@
 {
     "name": "MHz176",
-    "version_number": "0.1.1",
+    "version_number": "1.0.1",
     "website_url": "",
     "description": "Adds T-06-27, 1.76 MHz from Lobotomy Corporation, as an enemy. A recording of the day we must never forget.",
     "dependencies": [

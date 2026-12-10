@@ -1,3 +1,8 @@
+## 1.1.3
+- **Carried like an object**: while held, the game's follow forces are switched off, it stays stunned and it weighs 2 kg. It no longer feels tied to the floor: it tips, swings and flies like a loose object.
+- **Spawns as far as the game's own monsters**: the first time at the level's first-spawn point, then at a level point at least 18 m from the closest living player and within 35 m of someone (the game's rule). Before, it could appear 15 m from a player, or even closer once the level got crowded.
+- **Void kills like vanilla**: its orb is no longer moved to the edge of the pit. It appears where the monster died and the pit launches it back out, like the orbs of the game's own monsters.
+
 ## 1.1.2
 - It lets go of hidden players, like the vanilla monsters: it only picks and keeps a prey it perceives (line of sight from its head up to 30 m, 15 m when they crouch, 7.5 m when they crawl, or within 2 m when they are not crawling). Out of its sight for 5 s, it goes to where it last saw them and loses interest there (BoredTime), or after 8 more seconds of searching. Nobody in sight: it wanders. Before, it went for the nearest player within 60 m wherever they were. Config `SightRange`, `LoseSightTime`, `SearchTime`.
 - **Orb for void kills**: when this monster is killed in a pit, its enemy orb now appears on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit, out of reach.

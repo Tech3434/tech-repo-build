@@ -1,0 +1,9 @@
+{
+  "name": "PostmortemGrenades",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Drops and activates all grenades in inventory when a player dies. Only a host need this mod",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}

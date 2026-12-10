@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.2
+- Once someone has found the booth, it shows on everyone's map as an amber ticket.
+
+## 1.0.1
+- The train pops Birthday Boy's balloons now (whoever's nearest gets the blame).
+- Once someone has found the booth, the train also knocks items, carts and dead players' heads out of its way.
+- Fixed being unable to take a ticket for the rest of a level after some grabs.
+- Pressing [E] at the booth writes a line in the log saying why you did or didn't get a ticket.
+
+## 1.0.0
+- Once someone has found the booth, the train leans towards corridors near players (new NearPlayerBias option; 0 turns it off).
+
+## 0.9.3
+- Removed the testing keys (F3 summoned a train, F4 showed a still model).
+- Where the train runs is more varied: each corridor is one choice, as likely as any other, instead of long runs winning most of the time.
+
 ## 0.9.2
 - With no bare wall near the truck, the booth keeps searching outward from it, room by room, instead of turning up anywhere at random.
 

@@ -1,3 +1,7 @@
+## 1.1.2
+- **Spawns as far as the game's own monsters**: the first time at the level's first-spawn point, then at a level point at least 18 m from the closest living player and within 35 m of someone (the game's rule). Before, it could appear 15 m from a player, or even closer once the level got crowded.
+- **Void kills like vanilla**: its orb is no longer moved to the edge of the pit. It appears where the monster died and the pit launches it back out, like the orbs of the game's own monsters.
+
 ## 1.1.1
 - The dolls let go of hidden players, like the vanilla monsters: a doll only goes for a player it perceives (line of sight up to 20 m, 10 m when they crouch, 5 m when they crawl, or within 2 m when they are not crawling). Out of its sight for 4 s, it goes to where it last saw them and gives up there, or after 6 more seconds of searching. Nobody in sight: it roams. Before, every doll always went for the nearest player, wherever they were. Config `[Hunt] SightRange`, `LoseSightTime`, `SearchTime`.
 - **Orb for void kills**: a doll that falls into a pit (more than 6 m) is still destroyed whole, but it now drops the orb when it is the last doll of its family, on the edge of the pit (where it last stood over a floor, about 1.2 m back from the rim) instead of down in the pit. Also fixed: when the last doll alive was one of the extra dolls born from a split, it dropped no orb at all.

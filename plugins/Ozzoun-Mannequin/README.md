@@ -18,7 +18,7 @@ A new monster for R.E.P.O.: a life-size antique tailor's mannequin (1.9 m) in ag
 - After a successful hit it also loses interest (config `BoredAfterHit`).
 
 ## Counterplay
-- Frozen, **one player** can **grab and carry it** with the beam (no tug-of-war needed). It goes limp in your beam, like a gnome: it tips, swings and can be thrown. It shakes free after **10 s** (longer when several players hold it); dropped, it lies there **2 s** before getting back up.
+- Frozen, **one player** can **grab and carry it** with the beam (no tug-of-war needed). It goes limp in your beam like a loose object (2 kg, no pull back to the floor): it tips, swings and can be thrown. It shakes free after **10 s** (longer when several players hold it); dropped, it lies there **2 s** before getting back up.
 - **3 heavy hits** take it apart: left arm, right arm, then the head (death). A heavy hit is an object of 2 kg or more hitting it at 4 m/s or more, **or the Mannequin itself slammed into a wall, the floor or furniture at 6 m/s or more** while you hold it (or within 1 s of throwing it).
 - **250 HP**, tier 3.
 

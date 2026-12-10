@@ -15,7 +15,7 @@ A new monster for R.E.P.O.: two dozen sewer rats whose tails are knotted into on
 ## Counterplay
 - The king stays **out of its wall during the wave and 6 s after it**: the only moment it can be hit.
 - While it is out, **one player can grab and carry it** with the beam (it is small). Held, it cannot get back into its wall; it wriggles free after **5 s** (longer when several players hold it).
-- **Slam it**: smash it into the floor, a wall or furniture at **4 m/s** or more while you hold it: **40 damage** (120 HP: 3 slams). Let go or thrown, it drops like a weight, doesn't bounce, and lies dazed **1.2 s** (a slam in that window counts too) before scurrying off to a wall from where it landed.
+- **Slam it**, even bare-handed: smash it into the floor, a wall or furniture while you hold it (or right after throwing it). A heavy hit does **40 damage**, a medium hit **20** (120 HP: 3 heavy slams), using the game's own impact detection, the one that breaks a vase. Let go or thrown, it drops like a weight, doesn't bounce, and lies dazed **1.2 s** (a slam in that window counts too) before scurrying off to a wall from where it landed.
 - When its time out is over, or as soon as it is let go, it **scurries to the nearest wall and burrows into it** (into the floor if there is no wall around).
 - **120 HP**, tier 2. Killed, no more waves until it comes back like any monster.
 

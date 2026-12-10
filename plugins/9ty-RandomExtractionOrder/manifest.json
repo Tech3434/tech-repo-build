@@ -1,0 +1,7 @@
+{
+  "name": "RandomExtractionOrder",
+  "version_number": "0.5.6",
+  "website_url": "",
+  "description": "Randomize the order of every extraction and move the fixed truck-room point into the map. Find and activate each selected point to reveal its route. Uses vanilla quota amounts.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+}

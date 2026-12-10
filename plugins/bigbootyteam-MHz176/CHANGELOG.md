@@ -1,3 +1,9 @@
+- **1.0.1**
+    - Spawns about as often as a vanilla enemy now. The default Rarity was 60, which the game's pick (everyone in the tier rolls up to their rarity, highest roll wins) turned into almost never; it's 100 now, and a saved 60 is raised to 100 once.
+- **1.0.0**
+    - First full release. No gameplay changes.
+- **0.1.2**
+    - A new readme, which says how to calm it.
 - **0.1.1**
     - The static film round a room reaches all the way down to the floor (it stopped a little above it).
     - 500 health (was 3000; MaxHealth).

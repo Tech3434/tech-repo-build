@@ -1,3 +1,7 @@
+## 1.1.4
+- **Spawns as far as the game's own monsters**: the first time at the level's first-spawn point, then at a level point at least 18 m from the closest living player and within 35 m of someone (the game's rule). Before, it could appear 15 m from a player, or even closer once the level got crowded.
+- **Void kills like vanilla**: its orb is no longer moved to the edge of the pit. It appears where the monster died and the pit launches it back out, like the orbs of the game's own monsters.
+
 ## 1.1.3
 - **No more chapel over a pit**: she could pick a room with a hole in the floor, and with the altar or the aisle over the void, the ceremony ended in a fall to death. Her chapel spot now needs solid floor (level geometry within 0.4 m of the altar's height) every 0.5 m, from 1.5 m left to 1.7 m right of the aisle over its whole length, plus exactly under the altar, the aisle start and the chosen one's spots. Holes elsewhere in the room lower its score.
 

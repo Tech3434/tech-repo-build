@@ -1,3 +1,5 @@
+- **1.0.2**
+    - Crouching on the bed can no longer drop you through the shelter's floor, and if you do fall out you're put back in the room sooner.
 - **1.0.1**
     - New mod description.
     - Monsters that come back while someone's in the shelter come back all over the level, not round its entrance.

@@ -1,3 +1,9 @@
+- **1.0.2**
+    - It doesn't stay in one spot forever: after 3 minutes there, however busy it's been, it loses interest. It stops singing, lets everyone go, and moves on once no one is looking, or after 30 more seconds anyway. New settings: LosesInterestAfter and LosesInterestWatched.
+- **1.0.1**
+    - Spawns about as often as a vanilla enemy now. The default Rarity was 60, which the game's pick (everyone in the tier rolls up to their rarity, highest roll wins) turned into almost never; it's 100 now, and a saved 60 is raised to 100 once.
+    - Players that monsters can't notice (SCPItems' SCP-268 cap, or any mod that uses the game's own "no vision" list) are left alone: its song doesn't take them, and nobody is sent to fetch them.
+    - A new readme.
 - **1.0.0**
     - It no longer slides about while it's eating: it holds its place, and what's inside can't shove it.
     - After a meal it stays until no one has looked at it for 60 s in a row (LeavesAfterMealUnseen), instead of leaving the moment you turn away.
