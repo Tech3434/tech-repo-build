@@ -1,7 +1,0 @@
-{
-  "name": "WebcamMasks",
-  "version_number": "1.3.0",
-  "website_url": "https://github.com/roman-kalinin/repo-webcammasks",
-  "description": "Your live webcam on your robot's face. Everyone with the mod sees everyone. 3 styles, auto face framing. F8 setup, F9 on/off.",
-  "dependencies": ["BepInEx-BepInExPack-5.4.2100"]
-}
