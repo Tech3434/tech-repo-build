@@ -1,5 +1,37 @@
 # Changelog
 
+## 1.5.0
+
+- **"Waiting on" line.** Under the header, the panel now says in words who the load is waiting on,
+  why, and for how long: `WAITING ON  Bob  STILL LOADING THE LEVEL  0:42`. The reason follows the
+  real phase (switching levels, leaving the last level, loading the level, host building the level,
+  spawning in, spawning enemies, finishing the intro), names up to three players (`+N` beyond that,
+  `EVERYONE` when it is the whole room), and the timer restarts whenever the reason changes. The
+  line is dim while the load is healthy and turns red once it is flagged stuck. While the host
+  builds the level the game shares no finer progress, so that phase can only name the host.
+  `UI / ShowWaitingOn` turns it off.
+- **RETRY (host).** A new button next to LOBBY runs the stuck load again and lands on the **same
+  level**: the room stays together and the run goes on, where LOBBY and FORCE both give the level
+  up. Two-step like the others (`RETRY?`). With no transition in flight it is the game's own
+  restart; if one is already in flight it restarts the wedged pipeline the way FORCE does, without
+  the lobby retarget. Hidden while a lobby return is in flight.
+- **Suggested fix.** Once a load is flagged stuck, the "waiting on" line ends with what to try for
+  that holdup, fitted to what you are allowed to do: `TRY KICK OR RETRY`, `TRY RETRY` (the host's
+  own build, or nobody kickable), `TRY FORCE`, `TRY KICK` (moderators), or `ASK THE HOST`.
+- **Automatic rescue (host, off by default).** `Rescue / AutoRetrySeconds` presses RETRY once per
+  level load after the room has waited that long on the same holdup (gentle restart only, never a
+  forced one). `Rescue / AutoKickSeconds` then kicks (never bans) the players still holding the load
+  up; the retry always goes first, and nobody is kicked when more than half the room is behind,
+  since that points at the host. Both are 0 = off, with a 30s floor, and the line counts down the
+  last 30 seconds (`AUTO RETRY IN 12s`) so it never comes as a surprise.
+- **Fixed: FORCE could drop the host.** The game's reworked level-change pipeline cancels a scene
+  load that is interrupted mid-way and sends that player to the menu. Pressing FORCE in the second
+  or two while the host's own machine was switching scenes could do exactly that, and take the room
+  with it. FORCE (and the forced RETRY) now refuse while a scene load is in progress on the host,
+  before touching anything; press again once it lands.
+- On current game versions the reload barrier's ready list only reaches the host, so in that phase
+  a non-host's line says `WAITING ON  PLAYERS` instead of naming the whole room.
+
 ## 1.4.0
 
 - **Ping on every row**, colored by lag: green under 80ms, yellow under 150ms, orange under 250ms,

@@ -13,6 +13,10 @@ Everyone sees:
   the one player hanging the load is visible at a glance. When a load is genuinely stuck (the
   game's own ~25s verdict, or the panel's own backstop for the Start/reload phases it misses), the
   header flags **STUCK** and the blocking rows burn red
+- a **WAITING ON** line under the header that says it in words: who the load is waiting on, why
+  (still loading the level, host building the level, spawning in, finishing the intro...) and for
+  how long (`UI / ShowWaitingOn` turns it off). Once the load is flagged stuck it also says what to
+  try: `TRY KICK OR RETRY`, `TRY RETRY`, `ASK THE HOST`...
 - a per-player **voice control** on every row: a 0–200% gain slider with that player's live talking
   loudness riding inside it. It drives the game's **own** per-player mic gain, so it always matches
   the slider in the ESC menu — the same value, not a second one stacked on top
@@ -33,6 +37,13 @@ The **host** additionally gets:
   escalates to **FORCE** — a room-wide restart of the wedged transition — once a return is in
   flight (the vanilla stuck prompt only offers leaving the room; this bail keeps the room intact)
 
+- a **Retry** button that runs the stuck load again and lands on the **same level**, so the run goes
+  on with the room intact — for a hang that is nobody's fault to kick for
+- an optional **automatic rescue**, off by default: `Rescue / AutoRetrySeconds` retries once per
+  level load after that long on the same holdup, and `Rescue / AutoKickSeconds` then kicks (never
+  bans) whoever is still holding the load up. It never kicks when more than half the room is behind,
+  and the panel counts down the last 30 seconds before it acts
+
 ## Standalone vs. with SharePermissions
 
 The mod detects SharePermissions at startup and uses all of it when found:
@@ -44,7 +55,7 @@ The mod detects SharePermissions at startup and uses all of it when found:
 | Kick / Ban | The game's own kick & ban (host) | SharePermissions rules & wire protocol — moderators can kick remotely, bans are audited |
 | Role icons | Host crown only | Full tiers: host / moderator / mod user / no mod |
 | Player heads | No (role gems) | Each player's lobby head, talking, with the role gem as a badge (SharePermissions 2.33.0+) |
-| Lobby + FORCE rescue | Yes (host) | Yes (host) — native to this mod either way |
+| Lobby + FORCE rescue, Retry, automatic rescue | Yes (host) | Yes (host) — native to this mod either way |
 | Load states, talking meter, voice volume | Yes | Yes — volume is the game's own value in both modes |
 | Panel on/off toggle | This mod's config: `UI / ShowLoadingPanel` in `BepInEx/config/RED.LoadingWidget.cfg` | The same config entry — live, mid-load included |
 

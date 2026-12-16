@@ -1,3 +1,103 @@
+# 2.2.1
+
+- **New mutant — Walking Cavern (Bowtie, ID 53):** A second natural Bowtie mutant based on an idea by **FaltineLord**, expanding the roster alongside Toxic Lover from 36 to **38** mutants.
+  - **Blind cavern predator:** Vanilla visual locks and eye-tracking are completely suppressed; custom stone blindfolds, cavern mantle plates, roost arch, and stalactites/stalagmites give it a cave silhouette (zero colliders).
+  - **Amplified acoustic scouting:** Orbiting official Halloween bats (`particleHalloweenBats`) listen across an amplified radius (up to `19.0 m`, `2.6×` radius, attenuated `0.65×` through walls) for sprinting, jumping/sliding, footsteps, crouching movement, and game noises (`EnemyDirector.SetInvestigate`). Uncovered noise dispatches a Scout Bat Sortie that deals light damage (`5`) and sticks pulsing 3D echolocation sonar rings (`8.5 s`) onto the player, guiding Walking Cavern to investigate.
+  - **Bat swarm spew (replaces wind push):** Within `11.5 m` of a pinged uncovered player, it spews `2` large chaotic bat swarms (`3` during Final Extraction, up to `3` active, `11.5 s` duration) that climb vertically across rooms and high ledges, deal rapid bites (`4` dmg every `0.45 s`), and obscure vision with fluttering camera bats and a dark shroud.
+  - **Cover & counterplay:** Hiding under solid overhead cover (`1.15 m` clearance while crouching/crawling) or inside hide furniture / vents (`HideTriggers`, `CrawlTrigger`) completely blocks acoustic scouting, swarm bites, and vision obstruction while accelerating ping decay (`2.5×`). Bats cannot be damaged directly, stunning Walking Cavern disperses all large swarms, and killing/despawning it removes every bat and sonar ping.
+  - **Visuals & sync:** Official Halloween bat emitters + procedural fallback sprites, `11`-piece custom cavern/echolocation orb motif, EN/JA names (`Walking Cavern` / `歩く洞窟`), Bestiary page, and full host-authoritative multiplayer sync.
+- **New mutant — Toxic Lover (Heart Hugger, ID 54):** A second natural Heart Hugger mutant based on an idea by **FaltineLord**.
+  - **Briar thorns & venom glands:** Custom 3D briar base spikes, swaying stem thorn collars attached directly to `springLimbs`, head crown thorns, pulsing emerald venom sacs, and nectar blisters (zero colliders).
+  - **Toxic gas cloud (no pull):** Replaces Heart Hugger's pull guider with toxic clouds that briefly tumble-stun (`0.85 s`, `5.5 s` immunity cooldown) and apply exposure-scaled DoT poison (`4.5 s` initial + `4.0 s` per cloud second up to `28 s`, dealing `2` dmg every `1.0 s`) alongside green eye flash, poison fumes, and a localized **TOXIC POISON / 猛毒状態** HUD timer.
+  - **Full-HP cures & level-only emergency packs:** Health Packs and Swiftbroom green healing potions (`ValuableSmallPotion` → `EnemyTickHealAura`) cure poison **even when the player is at full HP**. At match start, if a Toxic Lover is present, `1` level-only Small Health Pack per player spawns in random non-Truck/non-Start rooms (`ToxicFieldHealthPack`); it does not decrement purchased stats on use and dissolves cleanly before leaving the level or entering the Truck.
+  - **Proximity snap-bites & always-active thorns:** Approaching within `2.85 m` triggers fast `ChompGasp` -> `Chomp` bites (`0.55 s` windup, `2.2 s` cooldown), and dangerous thorns deal `8` initial + `6` recurring damage every `0.65 s` to anyone grabbing its body—**even while stunned**.
+  - **Visuals & sync:** Emerald venom lights/particles, `11`-piece custom thorn/venom orb motif, EN/JA names (`Toxic Lover` / `トキシックラバー`), Bestiary page, and full multiplayer sync.
+- **Settings -> MUTANTS & Bestiary** updated to **38** mutants (`Walking Cavern` and `Toxic Lover` each have `[Mutants]` toggles and bilingual Bestiary pages with live 3D orb previews), alongside full dual-variant split/isolation support on `Bowtie` (`Singularity` / `Walking Cavern`) and `Heart Hugger` (`Heartbreak` / `Toxic Lover`).
+- **3D Mutant Orb & Bestiary Orb Overhaul:** Replaced stretched primitive orb attachments and uniform hot-pink vanilla glass across all 38 mutant orbs with a sculpted 14-mesh 3D motif kit (`orbmotifs.obj`), per-mutant outer glass / inner core / speckle / Fresnel recoloring, 2-tone solid/dark metallic relics + additive energy glow, physical grab & velocity tilt reactivity, viewer eye-tracking on ocular motifs, and clean native restoration when `[Visuals] MutantOrbEffects` is turned off. Also upgraded the **Mutant Bestiary** live 3D orb preview from an opaque sphere to a translucent native-shader glass soul-orb shell with an inner glowing nucleus and soft backlight halo (keeping undiscovered `???` entries as pure matte dark silhouettes).
+
+# 2.2.0
+
+- **New mutant — Banshee (Robe, ID 51):** A second natural Robe mutant based on an idea by **FaltineLord**, expanding the roster alongside Cerberus from 34 to **36** mutants.
+  - **Never strikes, never dies:** All Robe attack states (swipe, stuck attack, look-under attacks) are blocked. Damage that would take it below `30%` HP is capped there and makes it flee at `2.1×` speed for `9 s`, untouchable, after which it heals to full and ignores players for `16 s`. Stuns and knockback still work. Falling into a pit bounces it back up and returns it to its last safe floor without harm.
+  - **Keening:** When it spots a player it follows at `4.2 m` and cries every `6.5 s` (`15–23 s` while wandering). Each cry drains up to `42` stamina over `1.6 s` within `12.5 m` (radius cut to `55%` through walls; at least `40%` of the drain at the edge), is heard through every muffling effect, and sends all monsters within `16 m` to investigate. Expanding spectral rings show the cry's reach.
+  - **Clinging mist:** It trails mist patches (`30 s`, up to `18`) that slow players to `62%` speed, darken and desaturate their view behind a drifting veil, and muffle all sound except the Banshee's cries. Stunning it disperses its mist.
+  - **Final Extraction:** Faster (`1.35×`), follows at `2.6 m`, cries every `4.2 s` with a `15 m` radius and `58` stamina drain, pings monsters to the player within `24 m`, leaves longer-lasting mist, and seeks out the nearest player every `12 s`.
+  - **Visuals & sync:** Seven orbiting veil wisps, a glowing mouth and trailing mist on the Robe, a custom 10-piece orb motif, EN/JA names (`Banshee` / `バンシー`) and full multiplayer sync.
+- **New mutant — Cerberus (Elsa, ID 52):** A second natural Elsa mutant based on an idea by **FaltineLord**.
+  - **Which one is real?** On sighting a player within `14 m` it vanishes in smoke and returns as three identical dogs that run between spots around the players, bark in unison and beg for pets. The real dog casts a shadow, leaves glowing paw prints and never flickers; the doubles cast none and flicker now and then.
+  - **Pet the real one:** Pet the real dog `5` times (one pet counts every `0.45 s`) within `26 s` (`+4 s` per extra player, up to `38 s`). Each dog shows a pet counter and timer. The pack reshuffles with a whistle and smoke every second pet or every `9 s`. Grabbing at a double makes it fizzle (it re-forms after `3 s`) and costs `4 s`.
+  - **Success:** The doubles fade away, the real Elsa trots off happy, and players within `8 m` heal `15` HP. It will not play again for `90 s`.
+  - **Failure:** Running out of time or hurting any of the three (including a prop thrown into a double) turns them all into hellhounds. The real Elsa transforms as usual; each double telegraphs for `1 s`, lunges once (`15 m/s`, `30` damage, `1.2 s` tumble) and burns away. Doubles are visual only: they drop no orbs and never count as enemies.
+  - **Visuals & sync:** Mirrored Elsa doubles, smoke/sparkle/hellfire puffs, paw prints, per-dog pet badges, a custom 9-piece orb motif, EN/JA names (`Cerberus` / `ケルベロス`) and host-validated fake-pet sync.
+- The **Settings -> MUTANTS** grid now lists 36 mutants (`3×12`), and both new mutants have their own `[Mutants]` toggle. Disabling Threadwraith or Fenrir lets Banshee or Cerberus still roll on their base enemy.
+- **New — Mutant Bestiary:** Open **Settings -> MUTANTS -> BESTIARY** (main menu, lobby or pause menu).
+  - **All 36 mutants have a page**, in English and Japanese: summary, abilities, tells, counters and a short field note, plus base enemy, role, a `1–5` threat rating and idea credits.
+  - **Live 3D preview:** each page renders the mutant's own orb motif turning in a small studio. Undiscovered mutants show as a black silhouette named `???`, with only their base enemy as a clue.
+  - **Research levels (★☆☆ → ★★★):** meet a mutant to register it (summary and abilities). Meet it twice, or be killed by it, to unlock tells and counters. See one die, or meet it five times, to unlock the field note. A mutant counts as met when it is on your screen, within `24 m` and not behind a wall, or when it hurts you.
+  - **Your records:** encounters, times you saw it defeated, times it killed you, and first/last meeting dates. Progress is saved per machine in `BepInEx/config/Matsu.MutantEnemies.bestiary.txt` and survives updates and config resets.
+  - **Ranks and progress:** an overall research percentage and five ranks from Rookie Surveyor to Mutant Doctor. Sort the list by book order, threat, research or base enemy.
+  - **In-game notices:** a toast slides in when a mutant is added or its research level goes up. `[Bestiary] Notifications` turns them off, and `[Bestiary] UnlockAll` shows every page fully researched without touching your saved progress.
+- **New — Floor events:** from level 2, each level has a `25%` chance (`[FloorEvents] Chance`) of a random event, announced with a banner at the start and a tag in the top right corner:
+  - **Mutant Night:** mutation chance doubled (at least `+15` points). Mutant orbs are worth `1.3×` more.
+  - **Bounty:** one mutant gets a gold on-screen marker with its distance. Its orb is worth `2×` more, and everyone is told when it is claimed. Banshee, which cannot die, is never the bounty.
+  - **Shrouded Floor:** mutant auras are hidden. Mutant orbs are worth `1.6×` more.
+  - **Calm before the Storm:** no natural mutants on this floor, and the next floor is a **Storm**: every enemy mutates and mutant orbs are worth `1.25×` more.
+  - The existing guaranteed surge every 5 levels is now announced as **Mutation Surge**. The host's event applies to everyone, and `[FloorEvents] Enabled` turns random events off.
+- **Lighter:** the plugin DLL is down from `5.8 MB` to `2.3 MB` (model files are now compressed), and the package icon from `1.4 MB` to `90 KB`. Cerberus's hidden doubles no longer copy the real dog's pose, the Banshee's veil skips work while off screen or when no mist is out, and the new HUD and floor-event checks only update when something changes.
+- **Fewer sudden stutters:** Snatcher (Hidden) no longer measures nav-mesh paths from every point of the level to every extraction every 0.4 s while a cart is near; the table is built once per level, a little each frame. Abductor (Oogly) builds its carry map gradually while it roams instead of all at once when it grabs someone (that was tens of thousands of ray casts in one frame), and only measures the nearest pits, enemies and sites. Robe dolls check one relocation at a time, and Necromancer, Heartbreak and Deadeye no longer create new lists every frame.
+- **Stutter log:** when a frame takes longer than `80 ms`, one line in the BepInEx log says how much of it was this mod and which mutants (`[Debug] StutterLog`, `StutterThresholdMs`). If you still get hitches, sending that line helps a lot.
+
+## 日本語
+
+# 2.2.1
+
+- **新変異体「歩く洞窟（Walking Cavern / ボウタイ・ID 53）」を追加：** **FaltineLord** さんの原案をもとに、ボウタイの第2自然出現変異体を追加しました。トキシックラバーとあわせて全36種から **全38種** になりました。
+  - **盲目の洞窟棲み：** 通常の視覚検知や視線ロックを完全に無効化し、石の目隠し・洞窟外殻・止まり木アーチ・鍾乳石/石筍の専用3Dパーツ（当たり判定なし）を追加しています。
+  - **高感度の音響索敵とエコーロケーション：** 本編のハロウィンイベント用コウモリ（`particleHalloweenBats`）が周囲を旋回し、最大 `19.0 m`（`2.6倍`・壁越し `0.65倍`）の音（ダッシュ・ジャンプ/スライディング・足音・しゃがみ移動・物音）を拾うと偵察コウモリを放ちます。遮蔽物に隠れていない相手に命中すると小ダメージ（`5`）を与え、`8.5秒` 間パルス発光する3Dエコーロケーション音波リングを貼り付けて本体を誘導します。
+  - **コウモリの大群吐き出し（風吹き飛ばしを置換）：** 音波がついた未遮蔽のプレイヤーへ `11.5 m` 以内に近づくと、風のかわりに `2` 群（最終抽出中は `3` 群・同時最大 `3`・持続 `11.5秒`）の凶暴なコウモリ群を吐き出します。大群は別の部屋や高い足場（Y軸上昇）まで追いかけ、`0.45秒` ごとに `4` ダメージの連続噛みつきと、画面内を舞うコウモリ＋暗転による視界妨害を与えます。
+  - **遮蔽物・通気口による完全対策と解除条件：** 家具の下・通気口（`HideTriggers` / `CrawlTrigger`）・低い天井の下でのしゃがみ/伏せで全コウモリの索敵・ダメージ・視界妨害を完全に防げ、音波の減衰も `2.5倍` 早まります。コウモリ自体にはダメージを与えられませんが、歩く洞窟をスタンさせると吐き出された大群が消滅し、撃破・消滅させると周囲のコウモリも音波もすべて消えます。
+  - **見た目・同期：** 本編ハロウィンコウモリ粒子＋フォールバック描写、専用11パーツのオーブ造形、日英名（`Walking Cavern` / `歩く洞窟`）、変異体図鑑ページ、ホスト権威のマルチプレイ同期に対応しています。
+- **新変異体「トキシックラバー（Toxic Lover / ハートハガー・ID 54）」を追加：** **FaltineLord** さんの原案をもとに、ハートハガーの第2自然出現変異体を追加しました。
+  - **棘の蔓と脈打つ毒腺：** 根本の棘輪、`springLimbs` に追従する茎のトゲ首輪、頭部の棘冠・脈打つ毒腺・蜜胞の専用3Dパーツ（当たり判定なし）を追加しています。
+  - **引き寄せない猛毒ガス：** 従来の引き寄せ（`EnemyHeartHuggerGasGuider`）をなくし、触れると短時間スタン（`0.85秒`・免疫 `5.5秒`）＋ガス滞在時間に比例して延びる継続毒（初期 `4.5秒`＋滞在1秒あたり `4.0秒`・最大 `28秒`・毎秒 `2` ダメ）を付与します。毒状態中は専用の緑煙エフェクトと **猛毒状態 / TOXIC POISON** HUD バーが表示されます。
+  - **HP満タンでも解毒可能＆開始時の現地限定パック：** **HP満タン時でも** 回復パックおよびスウィフトブルームの緑回復ポーション（`ValuableSmallPotion` の回復オーラ）で毒を治療できます。トキシックラバー出現階の開始時には、トラックと初期部屋を除くランダムな部屋にプレイヤー人数分のスモール回復パックが自動配置されます（購入数統計を減らさず、レベル外やトラック内へ持ち出すと消滅します）。
+  - **接近噛みつき＆常時有効な棘ダメージ：** `2.85 m` 以内に近づくと素早く噛みつき（`ChompGasp` `0.55秒` -> `Chomp`）、全身の棘は **スタン中を含め** 掴んだプレイヤーへ初回 `8`＋以降 `0.65秒` ごとに `6` ダメージを与えます。
+  - **見た目・同期：** 毒緑発光粒子、専用11パーツのオーブ造形、日英名（`Toxic Lover` / `トキシックラバー`）、変異体図鑑ページ、マルチプレイ同期に対応しています。
+- **設定 -> 変異体設定（MUTANTS）・変異体図鑑** を全 **38種** に対応（`[Mutants]` 個別トグル・日英図鑑ページ・3Dオーブプレビュー追加、ボウタイとハートハガーの第1/第2変異体個別無効化に対応）。
+- **変異オーブ＆図鑑3Dプレビューの全面刷新：** 全38種の変異オーブで従来の引き伸ばし簡易パーツと共通のホットピンクガラスを廃止し、14種の専用3D造形メッシュ（`orbmotifs.obj`）、変異体ごとの外殻ガラス・内部核・浮遊斑点・フレネル縁取り色の個別着色、金属/黒鉄と加算発光の2トーン質感、掴み時・移動時の物理反応、目玉系モチーフの視線追従を実装しました（`[Visuals] MutantOrbEffects` をオフにするとバニラ見た目へ綺麗に復元されます）。あわせて **変異体図鑑** の3Dオーブプレビューも不透明な球体から半透明のガラス外殻＋内部発光核＋ソフトバックライトへと刷新しています（未発見 `???` はマットな黒シルエットを維持）。
+
+# 2.2.0
+
+- **新変異体「バンシー（Banshee / ローブ・ID 51）」を追加：** **FaltineLord** さんの原案をもとに、ローブの第2自然出現変異体を追加しました。ケルベロスとあわせて全34種から **全36種** になりました。
+  - **攻撃せず、死なない：** ローブの攻撃（なぎ払い・詰まり時攻撃・のぞき込み攻撃）をすべて封じています。HPが `30%` を下回るダメージはそこで止まり、`9秒` 間 `2.1倍` の速さで逃げます（逃走中は無敵）。その後HPが全回復し、`16秒` はプレイヤーを無視します。スタンやノックバックは通常どおり効きます。奈落に落ちると跳ね戻り、最後にいた安全な床へ無傷で戻ります。
+  - **泣き叫び：** プレイヤーを見つけると `4.2 m` 離れてついて回り、`6.5秒` ごと（うろつき中は `15〜23秒` ごと）に叫びます。叫びは `12.5 m` 以内（壁越しは `55%` に縮小、端でも `40%` は有効）のスタミナを `1.6秒` かけて最大 `42` 奪い、音がこもる効果の中でもはっきり聞こえ、`16 m` 以内のモンスターを呼び寄せます。叫びの届く範囲は広がる霊光の輪で見えます。
+  - **まとわりつく霧：** 通った跡に霧（`30秒`、最大 `18` 個）を残します。中ではプレイヤーの移動速度が `62%` になり、視界が暗く色あせて霧のヴェールがかかり、バンシーの叫び以外の音がこもります。スタンさせると霧が晴れます。
+  - **最終抽出：** 速度 `1.35倍`、追従距離 `2.6 m`、叫びは `4.2秒` ごと・半径 `15 m`・スタミナ `58` 減少になり、`24 m` 以内のモンスターをプレイヤーの位置へ呼び、霧も長く残ります。`12秒` ごとに一番近いプレイヤーを探しに来ます。
+  - **見た目・同期：** ローブの周りを回る7つの霊気、光る口、たなびく霧、専用10パーツのオーブ、日英名（`Banshee` / `バンシー`）、マルチプレイ同期に対応しています。
+- **新変異体「ケルベロス（Cerberus / エルサ・ID 52）」を追加：** **FaltineLord** さんの原案をもとに、エルサの第2自然出現変異体を追加しました。
+  - **本物はどれ？** `14 m` 以内でプレイヤーを見つけると煙とともに消え、そっくりな3匹の犬になって戻ってきます。3匹はプレイヤーの周りを走り回り、そろって吠えてなでてほしがります。本物には影があり、光る足跡を残し、ちらつきません。偽物には影がなく、ときどきちらつきます。
+  - **本物をなでる：** 制限時間 `26秒`（1人増えるごとに `+4秒`、最大 `38秒`）以内に本物を `5` 回なでます（`0.45秒` に1回カウント）。各犬の上に回数とタイマーが表示されます。2回なでるごと、または `9秒` ごとに口笛と煙で3匹の位置が入れ替わります。偽物をつかむと消えて（`3秒` 後に復活）残り時間が `4秒` 減ります。
+  - **成功：** 偽物が消え、本物のエルサは満足して去り、`8 m` 以内のプレイヤーのHPが `15` 回復します。その後 `90秒` は再び現れません。
+  - **失敗：** 時間切れ、またはどれか1匹でも傷つける（偽物に物を投げ当てるのも含む）と、3匹とも凶暴化します。本物のエルサは通常どおり変身し、偽物は `1秒` の予告のあと1回だけ飛びかかって（`15 m/s`・`30` ダメージ・`1.2秒` 転倒）燃え尽きます。偽物は見た目だけの存在で、オーブを落とさず、敵の数にも数えられません。
+  - **見た目・同期：** エルサの姿を写した偽物、煙・きらめき・業火のエフェクト、足跡、犬ごとのなでカウンター、専用9パーツのオーブ、日英名（`Cerberus` / `ケルベロス`）、ホストが判定する偽物なでの同期に対応しています。
+- **設定 -> 変異体設定（MUTANTS）** は全36種（`3×12`）になり、新しい2体にもそれぞれ `[Mutants]` の個別設定があります。影縫いやフェンリルをオフにしても、同じ元の敵にバンシーやケルベロスが出現します。
+- **新機能「変異体図鑑」：** **設定 -> 変異体設定 -> 変異体図鑑** から開けます（メインメニュー・ロビー・ポーズ画面）。
+  - **全36種のページ**を日本語と英語で収録しました。概要・能力・予兆・対策・調査メモに加え、元の敵、タイプ、`1〜5` の脅威度、原案者のクレジットを表示します。
+  - **3Dプレビュー：** 各ページでその変異体専用のオーブ造形が回転表示されます。未発見の変異体は黒いシルエットと「？？？」で表示され、手がかりは元の敵だけです。
+  - **研究レベル（★☆☆ → ★★★）：** 遭遇すると登録され、概要と能力が分かります。2回遭遇するか、その変異体にやられると予兆と対策が解放されます。倒されるところを見るか、5回遭遇すると調査メモが解放されます。画面に映っていて `24 m` 以内、かつ壁の向こうでないとき、またはダメージを受けたときに遭遇として数えます。
+  - **自分の記録：** 遭遇数、討伐を目撃した数、やられた回数、初遭遇・最終遭遇の日時を記録します。進行状況は PC ごとに `BepInEx/config/Matsu.MutantEnemies.bestiary.txt` に保存され、アップデートや設定のリセットでも消えません。
+  - **称号と研究度：** 全体の研究度（%）と、「新人調査員」から「変異体博士」までの5段階の称号があります。一覧は図鑑順・脅威度順・研究度順・元の敵順に並べ替えられます。
+  - **ゲーム中の通知：** 変異体が登録されたときや研究レベルが上がったときに、右上に通知が出ます。`[Bestiary] Notifications` で通知をオフにでき、`[Bestiary] UnlockAll` で保存データはそのままに全ページを解明済みで表示できます。
+- **新機能「階イベント」：** レベル2以降、各階に `25%`（`[FloorEvents] Chance`）の確率でランダムなイベントが起きます。開始時にバナーで告知し、右上にイベント名を表示します。
+  - **変異の夜：** 変異率が2倍（最低でも `+15` ポイント）。変異体のオーブの価値が `1.3倍`。
+  - **賞金首：** 1体の変異体に金色のマーカーと距離が表示されます。そのオーブの価値が `2倍` になり、討伐すると全員に告知されます。死なないバンシーは賞金首に選ばれません。
+  - **擬態の階：** 変異体のオーラが見えなくなります。変異体のオーブの価値が `1.6倍`。
+  - **嵐の前の静けさ：** この階には変異体が自然出現しません。その代わり次の階は **嵐** になり、すべての敵が変異し、変異体のオーブの価値が `1.25倍` になります。
+  - これまでの5レベルごとの確定抽選も **変異の大潮** として告知するようにしました。イベントはホストの抽選が全員に適用され、`[FloorEvents] Enabled` でランダムイベントをオフにできます。
+- **軽量化：** モデルデータを圧縮して DLL を `5.8 MB` から `2.3 MB` に、パッケージのアイコンを `1.4 MB` から `90 KB` にしました。見えていないケルベロスの分身は本物の姿を写さなくなり、バンシーの霧の演出は画面外や霧がないときに処理を省きます。新しい HUD と階イベントの確認も、変化があるときだけ更新します。
+- **急なカクつきを減らしました：** スナッチャー（ヒドゥン）は、近くにカートがあると0.4秒ごとに「マップ中の全地点から全納品所までの経路」を計算し直していました。これを、階ごとに1回、少しずつ計算して使い回すようにしました。アブダクター（ウーグリー）は、プレイヤーを掴んだ瞬間に運び先の地図をまとめて作っていました（1フレームで数万回のレイ判定）。これを、徘徊中に少しずつ作るようにし、近くの穴・敵・地点だけを調べるようにしました。ローブの人形は移設の判定を1体ずつ行い、ネクロマンサー・ハートブレイク・デッドアイは毎フレームの新しいリスト作成をやめました。
+- **カクつきログ：** 1フレームが `80 ms` を超えたとき、BepInEx のログに「そのうちこのMODが何msで、どの変異体か」を1行書きます（`[Debug] StutterLog`、`StutterThresholdMs`）。まだカクつく場合は、その行を送ってもらえると原因をすぐ特定できます。
+
 # 2.1.3
 
 - **New mutant — Eye-Stalker (Peeper, ID 49):** Added a second natural Peeper mutant inspired by **FaltineLord**, expanding the roster alongside Hercules from 32 to **34** mutants (`3×12` **Settings -> MUTANTS** grid).

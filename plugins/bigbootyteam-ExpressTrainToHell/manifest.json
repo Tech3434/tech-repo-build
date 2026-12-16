@@ -1,6 +1,6 @@
 {
     "name": "ExpressTrainToHell",
-    "version_number": "1.0.2",
+    "version_number": "1.0.3",
     "website_url": "",
     "description": "Adds T-09-86, the Express Train to Hell from Lobotomy Corporation. If you don't get a ticket in time, the train runs through you.",
     "dependencies": [
